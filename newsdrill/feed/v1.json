@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-02T23:04:16+09:00",
+  "generatedAt": "2026-12-02T23:52:56+09:00",
   "issues": [
     {
       "id": "2026-10-23-fri",
@@ -5772,6 +5772,13 @@
                   "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04538.html",
                   "publishedOn": "2026-11-30",
                   "retrievedOn": "2026-12-02"
+                },
+                {
+                  "title": "Exchange of Diplomatic Notes for the Entry into Force of the Agreement between the Government of Japan and the Government of the Kingdom of the Netherlands Concerning Reciprocal Provision of Supplies and Services between the Self-Defense Forces of Japan and the Armed Forces of the Kingdom of the Netherlands（英語版の報道発表）",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/press/release/pressite_000001_02890.html",
+                  "publishedOn": "2026-11-30",
+                  "retrievedOn": "2026-12-02"
                 }
               ],
               "terms": [
@@ -5790,7 +5797,7 @@
                     "秘密の情報を互いにやり取りするときの、保護の方法"
                   ],
                   "answer": 0,
-                  "explanation": "ACSA は物品役務相互提供協定のことで、自衛隊と相手の国の軍隊が、物品や役務を互いに提供するときの決済の手続きなどの枠組みを定める。日蘭ACSA は、2026年11月30日の公文の交換により、2026年12月30日に効力を生じる。"
+                  "explanation": "ACSA は、英語の Acquisition and Cross-Servicing Agreement を略した呼び名で、日本語では物品役務相互提供協定という。自衛隊と相手の国の軍隊が、物品や役務を互いに提供するときの決済の手続きなどの枠組みを定める。日蘭ACSA は、2026年11月30日の公文の交換により、2026年12月30日に効力を生じる。"
                 }
               ]
             }
