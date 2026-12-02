@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-11-29T23:04:23+09:00",
+  "generatedAt": "2026-12-02T23:04:16+09:00",
   "issues": [
     {
       "id": "2026-10-23-fri",
@@ -5580,6 +5580,447 @@
         "common-chuobousai-kaichou-001",
         "2026-11-30-sougou-01-q2",
         "2026-11-30-kokusai-01-q2"
+      ]
+    },
+    {
+      "id": "2026-12-03-thu",
+      "number": 13,
+      "kind": "regular",
+      "publishAt": "2026-12-03T06:30:00+09:00",
+      "covers": {
+        "from": "2026-11-30",
+        "to": "2026-12-02"
+      },
+      "pages": [
+        {
+          "number": 1,
+          "section": "sougou",
+          "stories": [
+            {
+              "id": "2026-12-03-sougou-01",
+              "headline": "「書道」無形文化遺産に",
+              "eventOn": "2026-12-01",
+              "field": "bunka",
+              "body": "ユネスコの無形文化遺産保護条約の政府間委員会は2026年12月1日、日本が提案した「書道」を、「人類の無形文化遺産の代表的な一覧表」に登録することを決めた。委員会は11月30日から12月5日までの日程で、中国の｜廈門《アモイ》で開かれている。書道は、筆・墨・｜硯《すずり》・紙などを使い、伝統的な筆遣いや技法で文字を手書きする表現とされる。",
+              "sources": [
+                {
+                  "title": "「書道」の無形文化遺産保護条約「人類の無形文化遺産の代表的な一覧表」への登録",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04550.html",
+                  "publishedOn": "2026-12-01",
+                  "retrievedOn": "2026-12-02"
+                },
+                {
+                  "title": "「書道」のユネスコ無形文化遺産代表一覧表登録",
+                  "publisher": "文化庁",
+                  "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94471501.html",
+                  "publishedOn": "2026-12-01",
+                  "retrievedOn": "2026-12-02"
+                }
+              ],
+              "terms": [
+                "unesco"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-03-sougou-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月1日に、ユネスコの「人類の無形文化遺産の代表的な一覧表」への登録が決まった、日本の提案はどれか。",
+                  "choices": [
+                    "茶道",
+                    "華道",
+                    "書道",
+                    "俳句"
+                  ],
+                  "answer": 2,
+                  "explanation": "日本が提案した「書道」は、2026年12月1日、ユネスコの無形文化遺産の代表一覧表に登録されることが決まった。書道は、筆・墨・｜硯《すずり》・紙などを使い、伝統的な筆遣いや技法で文字を手書きする表現とされる。外務省と文化庁が同じ日に発表した。"
+                },
+                {
+                  "id": "2026-12-03-sougou-01-q2",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "ユネスコの無形文化遺産の代表一覧表への登録を、最終的に決めるのはどれか。",
+                  "choices": [
+                    "ユネスコの総会",
+                    "世界遺産条約にもとづく世界遺産委員会",
+                    "国際連合の総会",
+                    "無形文化遺産保護条約の政府間委員会"
+                  ],
+                  "answer": 3,
+                  "explanation": "代表一覧表への登録は、無形文化遺産保護条約の締約国から選ばれた24か国でつくる政府間委員会が、評価機関の勧告を踏まえて最終的に決める。「書道」の登録は、2026年12月1日、中国の｜廈門《アモイ》で開かれた第21回の委員会で決まった。世界遺産委員会は、世界遺産の登録を決める別の委員会。",
+                  "sources": [
+                    {
+                      "title": "「書道」の無形文化遺産保護条約「人類の無形文化遺産の代表的な一覧表」への登録",
+                      "publisher": "外務省",
+                      "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04550.html",
+                      "publishedOn": "2026-12-01",
+                      "retrievedOn": "2026-12-02"
+                    },
+                    {
+                      "title": "世界遺産（2026年12月2日に確認）",
+                      "publisher": "文化庁",
+                      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/",
+                      "retrievedOn": "2026-12-02"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "section": "keizai",
+          "stories": [
+            {
+              "id": "2026-12-03-keizai-01",
+              "headline": "失業率 10月は2.4%",
+              "eventOn": "2026-12-01",
+              "body": "総務省が2026年12月1日に公表した労働力調査によると、2026年10月の完全失業率（季節調整値）は2.4%で、9月と同じだった。就業者数は6900万人で、前の年の同じ月より35万人増え、3か月続けて増えた。完全失業者数は169万人で、前の年の同じ月より14万人減った。",
+              "sources": [
+                {
+                  "title": "労働力調査（基本集計）2026年（令和8年）10月分結果（2026年12月2日に確認）",
+                  "publisher": "総務省統計局",
+                  "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
+                  "publishedOn": "2026-12-01",
+                  "retrievedOn": "2026-12-02"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-03-keizai-01-q1",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "総務省が2026年12月1日に公表した労働力調査で、2026年10月の完全失業率（季節調整値）は、9月と同じ2.4%だった。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "2026年10月の完全失業率（季節調整値）は2.4%で、9月と同じ率だった。就業者数は6900万人で、前の年の同じ月より35万人増えた。労働力調査は、総務省統計局が毎月公表している。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-keizai-02",
+              "headline": "日韓 通貨スワップ更新",
+              "eventOn": "2026-12-01",
+              "body": "日本銀行と韓国銀行は2026年12月1日、日本と韓国の間の第三次二国間通貨スワップ契約を更新した。両国の当局が、互いに自国の通貨と米ドルを交換できるようにする契約で、交換の上限額は100億米ドルのまま変わらない。財務省と日本銀行が同じ日に発表した。",
+              "sources": [
+                {
+                  "title": "日＝韓国間の二国間通貨スワップ契約を更新しました（令和8年12月1日）",
+                  "publisher": "財務省",
+                  "url": "https://www.mof.go.jp/international_policy/financial_cooperation_in_asia/bsa/Pressrelease/20261127202604.html",
+                  "publishedOn": "2026-12-01",
+                  "retrievedOn": "2026-12-02"
+                },
+                {
+                  "title": "日・韓国間の二国間通貨スワップ契約の更新",
+                  "publisher": "日本銀行",
+                  "url": "https://www.boj.or.jp/intl_finance/cooperate/coop261201a.pdf",
+                  "publishedOn": "2026-12-01",
+                  "retrievedOn": "2026-12-02"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-03-keizai-02-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "日本が2026年12月1日に、二国間の通貨スワップ契約を更新した相手の国はどれか。",
+                  "choices": [
+                    "中国",
+                    "インド",
+                    "オーストラリア",
+                    "韓国"
+                  ],
+                  "answer": 3,
+                  "explanation": "日本銀行と韓国銀行は2026年12月1日、日本と韓国の間の第三次二国間通貨スワップ契約を更新した。財務省と日本銀行が同じ日に発表した。"
+                },
+                {
+                  "id": "2026-12-03-keizai-02-q2",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "日本と韓国が2026年12月1日に更新した二国間通貨スワップ契約は、どのような取り決めか。",
+                  "choices": [
+                    "両国が、相手の国から輸入する品物にかける関税を、互いに引き下げる取り決め",
+                    "両国の当局が、互いに自国の通貨と米ドルを交換できるようにする取り決め",
+                    "両国の中央銀行が、政策金利を互いに同じ水準にそろえて動かす取り決め",
+                    "両国の政府が、相手の国の国債を毎年一定の額ずつ買い入れる取り決め"
+                  ],
+                  "answer": 1,
+                  "explanation": "この契約は、日本と韓国の当局が、互いに自国の通貨と米ドルを交換できるようにするもの。金融のセーフティネットを強めることが目的とされ、交換の上限額は100億米ドルのまま変わらない。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "section": "kokusai",
+          "stories": [
+            {
+              "id": "2026-12-03-kokusai-01",
+              "headline": "日蘭ACSA 発効へ",
+              "eventOn": "2026-11-30",
+              "body": "日本とオランダは2026年11月30日、東京で外交上の公文を交換し、両国の物品役務相互提供協定（日蘭ACSA）が2026年12月30日に効力を生じることになった。自衛隊とオランダ軍が、物品や役務を互いに提供するときの決済の手続きなどの枠組みを定めている。",
+              "sources": [
+                {
+                  "title": "日・オランダ王国物品役務相互提供協定（日蘭ACSA）の効力発生のための外交上の公文の交換",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04538.html",
+                  "publishedOn": "2026-11-30",
+                  "retrievedOn": "2026-12-02"
+                }
+              ],
+              "terms": [
+                "acsa"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-03-kokusai-01-q1",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "日本とオランダが2026年11月30日に、効力発生のための公文を交換した「日蘭ACSA」は、自衛隊とオランダ軍の間の何を定める協定か。",
+                  "choices": [
+                    "物品や役務を互いに提供するときの、決済手続きなどの枠組み",
+                    "部隊が相手の国を訪れて活動するときの、隊員の法的な地位",
+                    "防衛装備品や技術を相手の国に移転するときの、取り扱い",
+                    "秘密の情報を互いにやり取りするときの、保護の方法"
+                  ],
+                  "answer": 0,
+                  "explanation": "ACSA は物品役務相互提供協定のことで、自衛隊と相手の国の軍隊が、物品や役務を互いに提供するときの決済の手続きなどの枠組みを定める。日蘭ACSA は、2026年11月30日の公文の交換により、2026年12月30日に効力を生じる。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "section": "shakai",
+          "stories": [
+            {
+              "id": "2026-12-03-shakai-01",
+              "headline": "オオガシラ属を指定",
+              "eventOn": "2026-12-01",
+              "body": "政府は2026年12月1日、外来生物法の施行令を改める政令を閣議決定した。ヘビの仲間のオオガシラ属は、すでに指定されている5種を含めて、全種が特定外来生物になる。政令は2027年1月4日に施行され、その日から、輸入や飼養、運搬、譲り渡しなどが原則として禁止される。",
+              "sources": [
+                {
+                  "title": "「特定外来生物による生態系等に係る被害の防止に関する法律施行令の一部を改正する政令」の閣議決定について",
+                  "publisher": "環境省",
+                  "url": "https://www.env.go.jp/press/press_05886.html",
+                  "publishedOn": "2026-12-01",
+                  "retrievedOn": "2026-12-02"
+                },
+                {
+                  "title": "添付資料1 政令の改正概要",
+                  "publisher": "環境省",
+                  "url": "https://www.env.go.jp/content/000444281.pdf",
+                  "publishedOn": "2026-12-01",
+                  "retrievedOn": "2026-12-02"
+                },
+                {
+                  "title": "添付資料1-別紙2 政令の改正概要（オオガシラ属）",
+                  "publisher": "環境省",
+                  "url": "https://www.env.go.jp/content/000444673.pdf",
+                  "publishedOn": "2026-12-01",
+                  "retrievedOn": "2026-12-02"
+                }
+              ],
+              "terms": [
+                "kakugi-kettei"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-03-shakai-01-q1",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "2026年12月時点の外来生物法で、特定外来生物に指定された生物は、輸入や飼うこと（飼養）が原則として禁止される。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "外来生物法（特定外来生物による生態系等に係る被害の防止に関する法律）は、特定外来生物の飼養・栽培・保管・運搬、輸入、譲り渡し、放出などを原則として禁止している。2026年12月1日の閣議決定で、ヘビの仲間のオオガシラ属の全種が特定外来生物になることが決まった（施行は2027年1月4日）。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "common": [
+        {
+          "number": 1,
+          "section": "joushiki",
+          "stories": [
+            {
+              "id": "2026-12-03-joushiki-01",
+              "headline": "ユネスコの本部",
+              "sources": [
+                {
+                  "title": "ユネスコとは（2026年12月2日に確認）",
+                  "publisher": "文部科学省（日本ユネスコ国内委員会）",
+                  "url": "https://www.mext.go.jp/unesco/003/001.htm",
+                  "retrievedOn": "2026-12-02"
+                }
+              ],
+              "terms": [
+                "unesco"
+              ],
+              "questions": [
+                {
+                  "id": "common-unesco-honbu-001",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月時点で、ユネスコ（国際連合教育科学文化機関）の本部がある都市はどれか。",
+                  "choices": [
+                    "ジュネーブ",
+                    "パリ",
+                    "ニューヨーク",
+                    "ウィーン"
+                  ],
+                  "answer": 1,
+                  "explanation": "ユネスコは、教育・科学・文化の協力と交流を通じて、国際平和と人類の福祉を進めることを目的とした国際連合の専門機関で、本部はフランスのパリにある。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-joushiki-02",
+              "headline": "完全失業率の計算",
+              "sources": [
+                {
+                  "title": "労働力調査に関するQ&A（回答）（2026年12月2日に確認）",
+                  "publisher": "総務省統計局",
+                  "url": "https://www.stat.go.jp/data/roudou/qa-1.html",
+                  "retrievedOn": "2026-12-02"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-shitsugyouritsu-teigi-001",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "総務省の労働力調査の完全失業率は、何に占める完全失業者の割合か。",
+                  "choices": [
+                    "労働力人口",
+                    "15歳以上の人口",
+                    "就業者の数",
+                    "総人口"
+                  ],
+                  "answer": 0,
+                  "explanation": "完全失業率は、労働力人口（就業者と完全失業者の合計）に占める完全失業者の割合。完全失業者を労働力人口で割り、100を掛けて求める。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-joushiki-03",
+              "headline": "為替介入の権限",
+              "sources": [
+                {
+                  "title": "為替介入（外国為替市場介入）とは何ですか？ 誰が為替介入の実施を決定し、誰が為替介入を行うのですか？（教えて！にちぎん。2026年12月2日に確認）",
+                  "publisher": "日本銀行",
+                  "url": "https://www.boj.or.jp/about/education/oshiete/intl/g19.htm",
+                  "retrievedOn": "2026-12-02"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-kawase-kainyuu-001",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "2026年12月時点の日本で、外国為替市場への介入（為替介入）は、誰の権限で行うとされているか。",
+                  "choices": [
+                    "日本銀行の総裁",
+                    "内閣総理大臣",
+                    "財務大臣",
+                    "金融庁の長官"
+                  ],
+                  "answer": 2,
+                  "explanation": "日本では、為替介入は財務大臣の権限で行うとされている。日本銀行は、財務大臣の代理人として、その指示にもとづいて為替介入の実務を行う。為替介入の正式な名前は「外国為替平衡操作」。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-joushiki-04",
+              "headline": "失業率と景気",
+              "sources": [
+                {
+                  "title": "労働力調査に関するQ&A（回答）（2026年12月2日に確認）",
+                  "publisher": "総務省統計局",
+                  "url": "https://www.stat.go.jp/data/roudou/qa-1.html",
+                  "retrievedOn": "2026-12-02"
+                }
+              ],
+              "terms": [
+                "keiki-doukou-shisuu"
+              ],
+              "questions": [
+                {
+                  "id": "common-shitsugyouritsu-chikou-001",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "2026年12月時点の景気動向指数で、完全失業率は、景気の動きに先立って動く「先行系列」に位置付けられている。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "景気動向指数で、完全失業率は、景気の動きに遅れて動く「遅行系列」に位置付けられている。有効求人倍率は、景気の動きとおおむね一致して動く「一致系列」。完全失業率は、有効求人倍率に遅れて動く傾向がある。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "section": "zatsugaku",
+          "stories": [
+            {
+              "id": "2026-12-03-zatsugaku-01",
+              "headline": "無形文化遺産の登録の順",
+              "sources": [
+                {
+                  "title": "「書道」のユネスコ無形文化遺産代表一覧表登録（印刷版）",
+                  "publisher": "文化庁",
+                  "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/pdf/94471501_01.pdf",
+                  "publishedOn": "2026-12-01",
+                  "retrievedOn": "2026-12-02"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-mukei-isan-jun-001",
+                  "kind": "order",
+                  "level": 3,
+                  "prompt": "日本が提案した次の4つを、ユネスコの無形文化遺産の代表一覧表に登録された年の早い順に並べよ。",
+                  "choices": [
+                    "能楽",
+                    "和食",
+                    "和紙",
+                    "伝統的酒造り"
+                  ],
+                  "answer": 0,
+                  "explanation": "文化庁の資料によると、登録された年は、能楽が2008年、「和食；日本人の伝統的な食文化」が2013年、「和紙：日本の｜手漉《てすき》和紙技術」が2014年、伝統的酒造りが2024年。書道は2026年に登録された。2008年には、人形浄瑠璃文楽と歌舞伎も登録されている。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "2026-12-03-sougou-01-q1",
+        "common-unesco-honbu-001",
+        "2026-12-03-keizai-01-q1",
+        "common-shitsugyouritsu-teigi-001",
+        "2026-12-03-keizai-02-q1",
+        "2026-12-03-keizai-02-q2",
+        "2026-12-03-shakai-01-q1",
+        "common-kawase-kainyuu-001",
+        "2026-12-03-kokusai-01-q1",
+        "common-shitsugyouritsu-chikou-001",
+        "2026-12-03-sougou-01-q2",
+        "common-mukei-isan-jun-001"
       ]
     }
   ],
@@ -16857,6 +17298,27 @@
           "publisher": "国際電気標準会議（IEC）",
           "url": "https://www.iec.ch/who-we-are",
           "retrievedOn": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "acsa",
+      "term": "ACSA（物品役務相互提供協定）",
+      "definition": "自衛隊と相手の国の軍隊が、物品や役務を互いに提供するときの、決済の手続きなどの枠組みを定める協定。英語では Acquisition and Cross-Servicing Agreement と書く。",
+      "sources": [
+        {
+          "title": "日・オランダ王国物品役務相互提供協定（日蘭ACSA）の効力発生のための外交上の公文の交換",
+          "publisher": "外務省",
+          "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04538.html",
+          "publishedOn": "2026-11-30",
+          "retrievedOn": "2026-12-02"
+        },
+        {
+          "title": "Exchange of Diplomatic Notes for the Entry into Force of the Agreement between the Government of Japan and the Government of the Kingdom of the Netherlands Concerning Reciprocal Provision of Supplies and Services between the Self-Defense Forces of Japan and the Armed Forces of the Kingdom of the Netherlands（英語版の報道発表）",
+          "publisher": "外務省",
+          "url": "https://www.mofa.go.jp/press/release/pressite_000001_02890.html",
+          "publishedOn": "2026-11-30",
+          "retrievedOn": "2026-12-02"
         }
       ]
     }
