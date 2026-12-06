@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-02T23:52:56+09:00",
+  "generatedAt": "2026-12-06T21:23:39+09:00",
   "issues": [
     {
       "id": "2026-10-23-fri",
@@ -6028,6 +6028,370 @@
         "common-shitsugyouritsu-chikou-001",
         "2026-12-03-sougou-01-q2",
         "common-mukei-isan-jun-001"
+      ]
+    },
+    {
+      "id": "2026-12-07-mon",
+      "number": 14,
+      "kind": "regular",
+      "publishAt": "2026-12-07T06:30:00+09:00",
+      "covers": {
+        "from": "2026-12-03",
+        "to": "2026-12-06"
+      },
+      "pages": [
+        {
+          "number": 1,
+          "section": "sougou",
+          "stories": [
+            {
+              "id": "2026-12-07-sougou-01",
+              "headline": "核兵器廃絶決議を採択",
+              "eventOn": "2026-12-04",
+              "field": "kokusai",
+              "body": "国連総会の本会議は2026年12月3日（日本時間4日）、米国のニューヨークで、日本が提出した核兵器廃絶のための決議「核兵器のない世界に向けた共通の取組」を採択した。賛成は148か国、反対は6か国、棄権は23か国だった。この決議は10月27日（日本時間28日）に国連総会の第1委員会で採択され、本会議での採択が勧告されていた。",
+              "sources": [
+                {
+                  "title": "我が国核兵器廃絶のための決議案の国連総会本会議での採択",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04569.html",
+                  "publishedOn": "2026-12-04",
+                  "retrievedOn": "2026-12-06"
+                }
+              ],
+              "terms": [],
+              "questions": [
+                {
+                  "id": "2026-12-07-sougou-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "日本が提出し、2026年12月3日（日本時間4日）に国連総会の本会議で採択された決議は、何のための決議か。",
+                  "choices": [
+                    "核兵器の廃絶",
+                    "海洋プラスチックごみの削減",
+                    "宇宙ごみの削減",
+                    "難民の保護"
+                  ],
+                  "answer": 0,
+                  "explanation": "国連総会の本会議は2026年12月3日（日本時間4日）、日本が提出した核兵器廃絶のための決議「核兵器のない世界に向けた共通の取組」を、148か国の賛成で採択した。反対は6か国、棄権は23か国。外務省が12月4日に発表した。"
+                },
+                {
+                  "id": "2026-12-07-sougou-01-q2",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "日本が出した核兵器廃絶のための決議案は、2026年12月に国連総会の本会議で採択される前に、総会のどの委員会で採択されていたか。",
+                  "choices": [
+                    "第3委員会",
+                    "第5委員会",
+                    "第1委員会",
+                    "第6委員会"
+                  ],
+                  "answer": 2,
+                  "explanation": "決議案は、2026年10月27日（日本時間28日）に国連総会の第1委員会で150か国の賛成で採択され、本会議での採択が勧告されていた。国連総会には6つの主要委員会があり、第1委員会は軍縮と国際安全保障の問題を扱う。第3委員会は社会開発や人権、第5委員会は国連の行財政、第6委員会は国際法の整備などを扱う。",
+                  "sources": [
+                    {
+                      "title": "我が国核兵器廃絶のための決議案の国連総会本会議での採択",
+                      "publisher": "外務省",
+                      "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04569.html",
+                      "publishedOn": "2026-12-04",
+                      "retrievedOn": "2026-12-06"
+                    },
+                    {
+                      "title": "国連総会（2026年12月6日に確認）",
+                      "publisher": "外務省",
+                      "url": "https://www.mofa.go.jp/mofaj/gaiko/unsokai/index.html",
+                      "retrievedOn": "2026-12-06"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "section": "keizai",
+          "stories": [
+            {
+              "id": "2026-12-07-keizai-01",
+              "headline": "予算編成の方針を決定",
+              "eventOn": "2026-12-04",
+              "body": "政府は2026年12月4日、令和9年度（2027年度）予算編成の基本方針を閣議決定した。令和9年度予算を「責任ある積極財政元年」の予算と位置付けた。補正予算に頼る財政運営をやめ、当初予算を中心に、計画的に財政を運営する形に改めるとしている。",
+              "sources": [
+                {
+                  "title": "令和９年度予算編成の基本方針（令和８年12月４日閣議決定）",
+                  "publisher": "内閣府",
+                  "url": "https://www5.cao.go.jp/keizai1/yokihoushin/r9_yosanhensei.pdf",
+                  "publishedOn": "2026-12-04",
+                  "retrievedOn": "2026-12-06"
+                },
+                {
+                  "title": "令和8年12月4日（金）定例閣議案件",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026120401.html",
+                  "publishedOn": "2026-12-04",
+                  "retrievedOn": "2026-12-06"
+                }
+              ],
+              "terms": [
+                "kakugi-kettei"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-07-keizai-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "政府が2026年12月4日に決めた令和9年度予算編成の基本方針で、これまで補正予算で手当てしてきた施策のうち、続けて必要なものは、どの予算で手当てすることを基本とするとされたか。",
+                  "choices": [
+                    "予備費",
+                    "特別会計",
+                    "基金",
+                    "当初予算"
+                  ],
+                  "answer": 3,
+                  "explanation": "令和9年度予算編成の基本方針は、補正予算に依存した財政運営から脱却し、当初予算を中心とした計画的な財政運営に転換するとした。これまで補正予算で手当てしてきた施策のうち、続けて必要なものは当初予算で手当てすることを基本とする。"
+                },
+                {
+                  "id": "2026-12-07-keizai-01-q2",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "令和9年度予算編成の基本方針は、2026年12月4日に、国会の議決を経て決定された。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "令和9年度予算編成の基本方針は、2026年12月4日の閣議で決定された（閣議決定）。基本方針は、令和9年度（2027年度）予算を「責任ある積極財政元年」の予算と位置付けた。",
+                  "sources": [
+                    {
+                      "title": "令和９年度予算編成の基本方針（令和８年12月４日閣議決定）",
+                      "publisher": "内閣府",
+                      "url": "https://www5.cao.go.jp/keizai1/yokihoushin/r9_yosanhensei.pdf",
+                      "publishedOn": "2026-12-04",
+                      "retrievedOn": "2026-12-06"
+                    },
+                    {
+                      "title": "令和8年12月4日（金）定例閣議案件",
+                      "publisher": "首相官邸",
+                      "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026120401.html",
+                      "publishedOn": "2026-12-04",
+                      "retrievedOn": "2026-12-06"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "common": [
+        {
+          "number": 1,
+          "section": "joushiki",
+          "stories": [
+            {
+              "id": "2026-12-07-joushiki-01",
+              "headline": "予算を作るのは",
+              "sources": [
+                {
+                  "title": "日本国憲法（2026年12月6日に確認）",
+                  "publisher": "デジタル庁（e-Gov 法令検索）",
+                  "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION",
+                  "retrievedOn": "2026-12-06"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-yosan-sakusei-001",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "日本国憲法では、毎会計年度の予算は、内閣が作成して国会に提出する。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "日本国憲法第86条は、内閣が毎会計年度の予算を作成し、国会に提出して、その審議を受け議決を経なければならないと定めている。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-joushiki-02",
+              "headline": "補正予算",
+              "sources": [
+                {
+                  "title": "財政法（2026年12月6日に確認）",
+                  "publisher": "デジタル庁（e-Gov 法令検索）",
+                  "url": "https://laws.e-gov.go.jp/law/322AC0000000034",
+                  "retrievedOn": "2026-12-06"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-hosei-yosan-001",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "2026年12月時点の財政法で、予算の作成後に生じた事由にもとづき、特に｜緊要《きんよう》となった経費を支出するために、内閣が作成して国会に提出できる予算はどれか。",
+                  "choices": [
+                    "暫定予算",
+                    "本予算",
+                    "予備費",
+                    "補正予算"
+                  ],
+                  "answer": 3,
+                  "explanation": "財政法第29条は、法律上・契約上の国の義務に属する経費の不足を補うときや、予算の作成後に生じた事由にもとづいて特に緊要となった経費を支出するときなどに限り、内閣が補正予算を作成して国会に提出できると定めている。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-joushiki-03",
+              "headline": "国の会計年度",
+              "sources": [
+                {
+                  "title": "財政法（2026年12月6日に確認）",
+                  "publisher": "デジタル庁（e-Gov 法令検索）",
+                  "url": "https://laws.e-gov.go.jp/law/322AC0000000034",
+                  "retrievedOn": "2026-12-06"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-kaikei-nendo-001",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "2026年12月時点の財政法で、国の会計年度は、毎年4月1日に始まり、翌年の3月31日に終わる。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "財政法第11条は、国の会計年度は毎年4月1日に始まり、翌年3月31日に終わると定めている。令和9年度予算は、2027年4月1日から2028年3月31日までの1年間の予算になる。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-joushiki-04",
+              "headline": "国連総会の投票権",
+              "sources": [
+                {
+                  "title": "国連憲章テキスト（2026年12月6日に確認）",
+                  "publisher": "国連広報センター",
+                  "url": "https://www.unic.or.jp/info/un/charter/text_japanese/",
+                  "retrievedOn": "2026-12-06"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-kokuren-soukai-tohyo-001",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "国際連合憲章で、国連総会での各加盟国の投票権の数は、その国が負担する分担金の額に応じて決まる。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "国際連合憲章第18条は、総会の各構成国（加盟国）は1個の投票権を持つと定めている。重要問題に関する総会の決定は、出席して投票する加盟国の3分の2の多数で行い、その他の問題は過半数で決める。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-joushiki-05",
+              "headline": "NPTの核兵器国",
+              "sources": [
+                {
+                  "title": "核兵器不拡散条約（NPT）の概要（2026年12月6日に確認）",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/gaiko/kaku/npt/gaiyo.html",
+                  "retrievedOn": "2026-12-06"
+                }
+              ],
+              "terms": [
+                "npt"
+              ],
+              "questions": [
+                {
+                  "id": "common-npt-kakuheikikoku-001",
+                  "kind": "multi",
+                  "level": 2,
+                  "prompt": "核兵器不拡散条約（NPT）で「核兵器国」と定められている国を、すべて選べ。",
+                  "choices": [
+                    "インド",
+                    "米国",
+                    "英国",
+                    "ドイツ",
+                    "パキスタン",
+                    "中国"
+                  ],
+                  "answers": [
+                    1,
+                    2,
+                    5
+                  ],
+                  "explanation": "NPT は、米国・ロシア・英国・フランス・中国の5か国を「核兵器国」と定め、それ以外の国に核兵器が広がるのを防ぐ。核兵器国は、1967年1月1日より前に核兵器などを製造して爆発させた国と定義されている。インドとパキスタンは NPT を締結していない。ドイツは、この5か国に入っていない。",
+                  "answer": 1
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-joushiki-06",
+              "headline": "国連と核軍縮の年",
+              "sources": [
+                {
+                  "title": "日本と国連（2026年12月6日に確認）",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/gaiko/jp_un/index.html",
+                  "retrievedOn": "2026-12-06"
+                },
+                {
+                  "title": "包括的核実験禁止条約（CTBT）（2026年12月6日に確認）",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/gaiko/kaku/ctbt/gaiyo.html",
+                  "retrievedOn": "2026-12-06"
+                },
+                {
+                  "title": "核兵器不拡散条約（NPT）の概要（2026年12月6日に確認）",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/gaiko/kaku/npt/gaiyo.html",
+                  "retrievedOn": "2026-12-06"
+                }
+              ],
+              "terms": [
+                "npt",
+                "ctbt",
+                "ptbt"
+              ],
+              "questions": [
+                {
+                  "id": "common-kakugunshuku-nen-jun-001",
+                  "kind": "order",
+                  "level": 3,
+                  "prompt": "次の4つの出来事を、起きた年の早い順に並べよ。",
+                  "choices": [
+                    "日本が国際連合に加盟する",
+                    "部分的核実験禁止条約（PTBT）が作成される",
+                    "核兵器不拡散条約（NPT）が発効する",
+                    "包括的核実験禁止条約（CTBT）が国連総会で採択される"
+                  ],
+                  "answer": 0,
+                  "explanation": "日本は1956年12月18日に80番目の加盟国として国連に加盟した。地下を除く核実験を禁止した PTBT は1963年にモスクワで作成され、NPT は1970年3月5日に発効した。地下を含むすべての核実験を禁止する CTBT は1996年9月に国連総会で採択されたが、2026年7月時点で発効していない。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "2026-12-07-sougou-01-q1",
+        "common-yosan-sakusei-001",
+        "common-hosei-yosan-001",
+        "2026-12-07-keizai-01-q1",
+        "common-kaikei-nendo-001",
+        "2026-12-07-sougou-01-q2",
+        "common-kokuren-soukai-tohyo-001",
+        "2026-12-07-keizai-01-q2",
+        "common-npt-kakuheikikoku-001",
+        "common-kakugunshuku-nen-jun-001"
       ]
     }
   ],
@@ -17326,6 +17690,45 @@
           "url": "https://www.mofa.go.jp/press/release/pressite_000001_02890.html",
           "publishedOn": "2026-11-30",
           "retrievedOn": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "npt",
+      "term": "NPT",
+      "definition": "核兵器不拡散条約のこと。英語では Treaty on the Non-Proliferation of Nuclear Weapons と書く。核兵器の拡散の防止、核軍縮、原子力の平和的利用を定めた条約。",
+      "sources": [
+        {
+          "title": "核兵器不拡散条約（NPT）の概要（2026年12月6日に確認）",
+          "publisher": "外務省",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/kaku/npt/gaiyo.html",
+          "retrievedOn": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "ctbt",
+      "term": "CTBT",
+      "definition": "包括的核実験禁止条約のこと。英語では Comprehensive Nuclear-Test-Ban Treaty と書く。地下を含むあらゆる空間での核兵器の実験的爆発などを禁止する条約で、2026年7月時点で発効していない。",
+      "sources": [
+        {
+          "title": "包括的核実験禁止条約（CTBT）（2026年12月6日に確認）",
+          "publisher": "外務省",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/kaku/ctbt/gaiyo.html",
+          "retrievedOn": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "ptbt",
+      "term": "PTBT",
+      "definition": "部分的核実験禁止条約のこと。大気圏内・宇宙空間・水中での核兵器の実験を禁止した条約で、地下の核実験は禁止の対象にしていなかった。",
+      "sources": [
+        {
+          "title": "包括的核実験禁止条約（CTBT）（2026年12月6日に確認）",
+          "publisher": "外務省",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/kaku/ctbt/gaiyo.html",
+          "retrievedOn": "2026-12-06"
         }
       ]
     }
