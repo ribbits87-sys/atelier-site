@@ -1,6 +1,6 @@
 # Haven Atelier
 
-> Haven Atelier は、資格試験と仕事に役立つ学習アプリを、個人で開発・運営しています。ゲンバドリル、ドローンドリル、カイゴドリル、キリカエドリル、ニュースドリル。
+> Haven Atelier は、資格試験と仕事に役立つ学習アプリを、個人で開発・運営しています。ゲンバドリル、ドローンドリル、カイゴドリル、キリカエドリル、ニュースドリル。iPhone は App Store、Android は Google Play で配信しています。
 > Haven Atelier is an independent developer of study apps for qualification exams and work in Japan: Genba Drill, Drone Drill, Kaigo Drill, Kirikae Drill, News Drill.
 
 Haven Atelier（屋号 Haven）は、学ぶ人のことばで、試験と仕事に必要な知識をくり返し学べるアプリを作っています。
