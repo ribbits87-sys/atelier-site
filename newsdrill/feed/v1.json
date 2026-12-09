@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-06T21:23:39+09:00",
+  "generatedAt": "2026-12-09T17:13:57+09:00",
   "issues": [
     {
       "id": "2026-10-23-fri",
@@ -6392,6 +6392,539 @@
         "2026-12-07-keizai-01-q2",
         "common-npt-kakuheikikoku-001",
         "common-kakugunshuku-nen-jun-001"
+      ]
+    },
+    {
+      "id": "2026-12-10-thu",
+      "number": 15,
+      "kind": "regular",
+      "publishAt": "2026-12-10T06:30:00+09:00",
+      "covers": {
+        "from": "2026-12-07",
+        "to": "2026-12-09"
+      },
+      "pages": [
+        {
+          "number": 1,
+          "section": "sougou",
+          "stories": [
+            {
+              "id": "2026-12-10-thu-sougou-01",
+              "headline": "GDP 下方改定",
+              "eventOn": "2026-12-08",
+              "field": "keizai",
+              "body": "内閣府は2026年12月8日、2026年7〜9月期の四半期別GDP速報の2次速報値を公表した。実質GDPの成長率（季節調整済前期比）はマイナス0.2％（年率換算でマイナス0.8％）で、11月16日に公表した1次速報値（マイナス0.0％、年率マイナス0.1％）から下方改定された。名目GDPの成長率は0.3％（年率1.0％）だった。",
+              "sources": [
+                {
+                  "title": "2026年7〜9月期四半期別ＧＤＰ速報（２次速報値）",
+                  "publisher": "内閣府経済社会総合研究所",
+                  "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/2026/qe263_2/pdf/gaiyou2632.pdf",
+                  "publishedOn": "2026-12-08",
+                  "retrievedOn": "2026-12-09"
+                },
+                {
+                  "title": "2026年７-９月期ＧＤＰ速報（２次速報値）〜ポイント解説〜",
+                  "publisher": "内閣府経済社会総合研究所",
+                  "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/2026/qe263_2/pdf/qepoint2632.pdf",
+                  "publishedOn": "2026-12-08",
+                  "retrievedOn": "2026-12-09"
+                }
+              ],
+              "terms": [],
+              "questions": [
+                {
+                  "id": "2026-12-10-thu-sougou-01-q1",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "2026年12月8日に公表された2026年7〜9月期のGDPの2次速報値で、実質GDPの成長率（季節調整済前期比）は、1次速報値から上方改定された。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "2次速報値の実質GDPの成長率（季節調整済前期比）はマイナス0.2％（年率マイナス0.8％）で、1次速報値のマイナス0.0％（年率マイナス0.1％）から下方改定された。民間在庫変動や公的固定資本形成などが下方改定された。"
+                },
+                {
+                  "id": "2026-12-10-thu-sougou-01-q2",
+                  "kind": "choice",
+                  "level": 3,
+                  "prompt": "GDP（国内総生産）に関する記述として、最も妥当なのはどれか。",
+                  "choices": [
+                    "GDPは、日本の居住者が、国内と海外で受け取った所得の総額である。",
+                    "外国企業の日本にある子会社が生み出した付加価値は、日本のGDPに含まれない。",
+                    "GDPは、国内での生産活動によって生み出された付加価値の総額である。",
+                    "日本のGDPの統計は、日本銀行が作成して公表している。",
+                    "GDPは、国が持つ資産から負債を差し引いた残高で、国富とも呼ばれる。"
+                  ],
+                  "answer": 2,
+                  "explanation": "国内総生産（GDP）は、国内での生産活動によって生み出された付加価値の総額である。1は、居住者が受け取った所得の総額を示すのは国民総所得（GNI）。2は、外国企業の在日子会社は日本の国内で生産活動をしているので、日本のGDPに含まれる（日本企業の海外支店は含まれない）。4は、GDPなどの統計（国民経済計算）を作成しているのは内閣府。5は、資産から負債を差し引いた残高は正味資産で、国富とも呼ばれる。",
+                  "sources": [
+                    {
+                      "title": "用語解説（2024年度国民経済計算年次推計 参考資料。2026年12月9日に確認）",
+                      "publisher": "内閣府 経済社会総合研究所",
+                      "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/sankou/pdf/term.pdf",
+                      "retrievedOn": "2026-12-09"
+                    },
+                    {
+                      "title": "国民経済計算とは（2026年12月9日に確認）",
+                      "publisher": "内閣府 経済社会総合研究所",
+                      "url": "https://www.esri.cao.go.jp/jp/sna/contents/sna.html",
+                      "retrievedOn": "2026-12-09"
+                    }
+                  ],
+                  "terms": [
+                    "gdp"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "section": "keizai",
+          "stories": [
+            {
+              "id": "2026-12-10-thu-keizai-01",
+              "headline": "10月の消費支出 実質減",
+              "eventOn": "2026-12-08",
+              "body": "総務省は2026年12月8日、2026年10月分の家計調査の結果を公表した。二人以上の世帯の1世帯当たりの消費支出は31万784円で、前年同月と比べて実質で1.4％減少した。名目では1.3％増加した。",
+              "sources": [
+                {
+                  "title": "家計調査報告 －2026年（令和8年）10月分－（2026年12月9日に10月分で確認）",
+                  "publisher": "総務省統計局",
+                  "url": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_mr.pdf",
+                  "publishedOn": "2026-12-08",
+                  "retrievedOn": "2026-12-09"
+                }
+              ],
+              "terms": [
+                "meimoku-jisshitsu"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-10-thu-keizai-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "総務省が2026年12月8日に公表した家計調査で、2026年10月の二人以上の世帯の消費支出は、前の年の同じ月と比べてどうだったか。",
+                  "choices": [
+                    "実質でも名目でも増えた",
+                    "実質でも名目でも減った",
+                    "実質では増え、名目では減った",
+                    "実質では減り、名目では増えた"
+                  ],
+                  "answer": 3,
+                  "explanation": "2026年10月の二人以上の世帯の消費支出は1世帯当たり31万784円で、前年同月と比べて、名目では1.3％増えたが、実質では1.4％減った。名目は、実際に使った金額のまま比べた値。実質は、物価の変動の影響を取り除いた値で、家計調査では消費者物価指数を使って計算している。使ったお金は増えたが、物価の上がり方のほうが大きかったので、実質では減ったことになる。",
+                  "sources": [
+                    {
+                      "title": "家計調査報告 －2026年（令和8年）10月分－（2026年12月9日に10月分で確認）",
+                      "publisher": "総務省統計局",
+                      "url": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_mr.pdf",
+                      "publishedOn": "2026-12-08",
+                      "retrievedOn": "2026-12-09"
+                    },
+                    {
+                      "title": "名目値と実質値の違いは？（2026年12月9日に確認）",
+                      "publisher": "内閣府 経済社会総合研究所",
+                      "url": "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/qa1.html",
+                      "retrievedOn": "2026-12-09"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "section": "kokusai",
+          "stories": [
+            {
+              "id": "2026-12-10-thu-kokusai-01",
+              "headline": "カザフと航空協定",
+              "eventOn": "2026-12-08",
+              "body": "日本とカザフスタンの両政府は、日・カザフスタン航空協定について実質合意に至った。外務省が2026年12月8日に発表した。両国の間の定期航空業務を安定して運営できるよう、法的な枠組みを定める協定で、両国は、協定の案文を確定させるなどして、早い時期の署名を目指す。",
+              "sources": [
+                {
+                  "title": "日・カザフスタン航空協定の実質合意",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04583.html",
+                  "publishedOn": "2026-12-08",
+                  "retrievedOn": "2026-12-09"
+                }
+              ],
+              "terms": [],
+              "questions": [
+                {
+                  "id": "2026-12-10-thu-kokusai-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "日本政府が2026年12月8日に、航空協定について実質合意に至ったと発表した相手国はどれか。",
+                  "choices": [
+                    "ウズベキスタン",
+                    "カザフスタン",
+                    "キルギス",
+                    "タジキスタン"
+                  ],
+                  "answer": 1,
+                  "explanation": "外務省は2026年12月8日、日本とカザフスタンの両政府が日・カザフスタン航空協定について実質合意に至ったと発表した。2025年12月の「中央アジア＋日本」対話・首脳会合の機会の日・カザフスタン首脳会談で、交渉の開始で一致していた。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-thu-kokusai-02",
+              "headline": "モンゴルと租税条約交渉",
+              "eventOn": "2026-12-07",
+              "body": "日本政府は2026年12月7日、モンゴル政府との間で租税条約を結ぶための交渉を始めると発表した。外務省によると、交渉は12月8日から行う予定。財務省によると、2026年12月1日の時点で、日本の租税条約などは91本で、158か国・地域に適用されている。",
+              "sources": [
+                {
+                  "title": "日・モンゴル租税条約の締結交渉の開始",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04576.html",
+                  "publishedOn": "2026-12-07",
+                  "retrievedOn": "2026-12-09"
+                },
+                {
+                  "title": "租税条約に関する資料（2026年12月9日に確認）",
+                  "publisher": "財務省",
+                  "url": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/index.htm",
+                  "retrievedOn": "2026-12-09"
+                }
+              ],
+              "terms": [
+                "sozei-jouyaku"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-10-thu-kokusai-02-q1",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "日本政府が2026年12月7日に、締結のための交渉を始めると発表したモンゴルとの租税条約は、主に何を内容とする条約か。",
+                  "choices": [
+                    "関税の引き下げや、輸入の数量制限の廃止",
+                    "両国の法人税の税率を、同じ水準にそろえること",
+                    "二重課税の除去や、脱税・租税回避の防止",
+                    "両国の消費税の税率を、同じ水準にそろえること"
+                  ],
+                  "answer": 2,
+                  "explanation": "財務省は、租税条約を「二重課税の除去並びに脱税及び租税回避の防止を主たる内容とする条約」と説明している。課税関係を安定させ、二国間の投資・経済交流を促す。日本政府は2026年12月7日、モンゴルとの租税条約の締結交渉を始めると発表し、交渉は12月8日から行う予定とした。",
+                  "sources": [
+                    {
+                      "title": "日・モンゴル租税条約の締結交渉の開始",
+                      "publisher": "外務省",
+                      "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04576.html",
+                      "publishedOn": "2026-12-07",
+                      "retrievedOn": "2026-12-09"
+                    },
+                    {
+                      "title": "租税条約に関する資料（2026年12月9日に確認）",
+                      "publisher": "財務省",
+                      "url": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/index.htm",
+                      "retrievedOn": "2026-12-09"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "section": "shakai",
+          "stories": [
+            {
+              "id": "2026-12-10-thu-shakai-01",
+              "headline": "犯罪被害者白書を決定",
+              "eventOn": "2026-12-08",
+              "body": "政府は2026年12月8日、令和7年度に講じた犯罪被害者等のための施策をまとめた「令和8年版犯罪被害者白書」を閣議で決定した。白書は犯罪被害者等基本法にもとづいて毎年国会に提出するもので、21回目となる。特集では、2026年4月からの5年間を期間とする第5次犯罪被害者等基本計画の策定を取り上げた。",
+              "sources": [
+                {
+                  "title": "令和8年12月8日（火）定例閣議案件",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026120801.html",
+                  "publishedOn": "2026-12-08",
+                  "retrievedOn": "2026-12-09"
+                },
+                {
+                  "title": "令和７年度犯罪被害者等施策（令和８年版犯罪被害者白書）〈概要〉",
+                  "publisher": "国家公安委員会・警察庁",
+                  "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/2026/gaiyou.pdf",
+                  "publishedOn": "2026-12-08",
+                  "retrievedOn": "2026-12-09"
+                }
+              ],
+              "terms": [
+                "kakugi-kettei"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-10-thu-shakai-01-q1",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "「白書」は、国会がまとめて政府に提出する報告書である。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "白書は、中央官庁が編集する政府の刊行物で、政治・経済・社会の実態や政府の施策の現状を国民に知らせることを主な目的とする。犯罪被害者白書は、犯罪被害者等基本法にもとづいて政府が毎年国会に提出する報告で、令和8年版は21回目。2026年12月8日に閣議で決定された。",
+                  "sources": [
+                    {
+                      "title": "日本-白書の調べ方（2026年12月9日に確認）",
+                      "publisher": "国立国会図書館（リサーチ・ナビ）",
+                      "url": "https://rnavi.ndl.go.jp/jp/guides/theme_honbun_205031.html",
+                      "retrievedOn": "2026-12-09"
+                    },
+                    {
+                      "title": "犯罪被害者等基本法（2026年12月9日に確認）",
+                      "publisher": "デジタル庁（e-Gov 法令検索）",
+                      "url": "https://laws.e-gov.go.jp/law/416AC1000000161",
+                      "retrievedOn": "2026-12-09"
+                    },
+                    {
+                      "title": "令和8年12月8日（火）定例閣議案件",
+                      "publisher": "首相官邸",
+                      "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026120801.html",
+                      "publishedOn": "2026-12-08",
+                      "retrievedOn": "2026-12-09"
+                    },
+                    {
+                      "title": "令和７年度犯罪被害者等施策（令和８年版犯罪被害者白書）〈概要〉",
+                      "publisher": "国家公安委員会・警察庁",
+                      "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/2026/gaiyou.pdf",
+                      "publishedOn": "2026-12-08",
+                      "retrievedOn": "2026-12-09"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "common": [
+        {
+          "number": 1,
+          "section": "joushiki",
+          "stories": [
+            {
+              "id": "2026-12-10-thu-joushiki-01",
+              "headline": "人権デー",
+              "sources": [
+                {
+                  "title": "世界人権宣言（2026年12月9日に確認）",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/gaiko/udhr/index.html",
+                  "retrievedOn": "2026-12-09"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-jinken-day-001",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "毎年12月10日の「人権デー」は、何が国際連合の総会で採択されたことにちなむか。",
+                  "choices": [
+                    "世界人権宣言",
+                    "子どもの権利条約",
+                    "女子差別撤廃条約",
+                    "国際連合憲章"
+                  ],
+                  "answer": 0,
+                  "explanation": "世界人権宣言は、1948年12月10日の第3回国連総会で採択された。1950年の第5回国連総会で、毎年12月10日を「人権デー」として、世界中で記念行事を行うことが決議された。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-thu-joushiki-02",
+              "headline": "閣議",
+              "sources": [
+                {
+                  "title": "内閣法（2026年12月9日に確認）",
+                  "publisher": "デジタル庁（e-Gov 法令検索）",
+                  "url": "https://laws.e-gov.go.jp/law/322AC0000000005",
+                  "retrievedOn": "2026-12-09"
+                },
+                {
+                  "title": "閣議（2026年12月9日に確認）",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/kakugi/index.html",
+                  "retrievedOn": "2026-12-09"
+                },
+                {
+                  "title": "内閣制度の概要（2.2 内閣の機能と運営。2026年10月23日に確認）",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/seido/seido_2_2.html",
+                  "retrievedOn": "2026-10-23"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-kakugi-001",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "内閣総理大臣と国務大臣（閣僚）による会議で、内閣がその職権を行うときに開くものを何というか。",
+                  "choices": [
+                    "両院協議会",
+                    "公聴会",
+                    "閣議",
+                    "審議会"
+                  ],
+                  "answer": 2,
+                  "terms": [
+                    "kakugi-kettei"
+                  ],
+                  "explanation": "内閣法は、内閣がその職権を行うのは閣議によるものとし、閣議は内閣総理大臣が主宰すると定めている。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-thu-joushiki-03",
+              "headline": "政府認定の拉致被害者",
+              "sources": [
+                {
+                  "title": "拉致問題の概要（2026年12月9日に確認）",
+                  "publisher": "政府拉致問題対策本部",
+                  "url": "https://www.rachi.go.jp/jp/ratimondai/index.html",
+                  "retrievedOn": "2026-12-09"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-rachi-higaisha-nin-001",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月時点で、日本政府が北朝鮮当局による拉致《らち》被害者として認定しているのは何人か。",
+                  "choices": [
+                    "11人",
+                    "17人",
+                    "23人",
+                    "30人"
+                  ],
+                  "answer": 1,
+                  "explanation": "日本政府は、帰国した5人を含む17人を、北朝鮮当局による拉致被害者として認定している。政府は、認定の有無にかかわらず、すべての拉致被害者の安全の確保と即時の帰国のために全力を尽くすとしている。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-thu-joushiki-04",
+              "headline": "国際人権規約",
+              "sources": [
+                {
+                  "title": "国際人権規約（2026年12月9日に確認）",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/gaiko/kiyaku/index.html",
+                  "retrievedOn": "2026-12-09"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-kokusai-jinken-kiyaku-001",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "国際人権規約（社会権規約と自由権規約）は、世界人権宣言の内容を基礎として、条約にしたものである。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "外務省の説明では、国際人権規約は世界人権宣言の内容を基礎として条約にしたもので、人権に関する条約の中で最も基本的で包括的なもの。社会権規約と自由権規約は1966年の第21回国連総会で採択され、1976年に発効した。日本は1979年に批准した。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-thu-joushiki-05",
+              "headline": "条約と憲法",
+              "sources": [
+                {
+                  "title": "日本国憲法（2026年12月9日に確認）",
+                  "publisher": "デジタル庁（e-Gov 法令検索）",
+                  "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION",
+                  "retrievedOn": "2026-12-09"
+                },
+                {
+                  "title": "日・カザフスタン航空協定の実質合意",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04583.html",
+                  "publishedOn": "2026-12-08",
+                  "retrievedOn": "2026-12-09"
+                },
+                {
+                  "title": "日・モンゴル租税条約の締結交渉の開始",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04576.html",
+                  "publishedOn": "2026-12-07",
+                  "retrievedOn": "2026-12-09"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-jouyaku-kenpo-001",
+                  "kind": "choice",
+                  "level": 3,
+                  "prompt": "条約に関する日本国憲法の定めについての記述として、最も妥当なのはどれか。",
+                  "choices": [
+                    "条約を締結するのは内閣で、条約の公布は内閣総理大臣が行う。",
+                    "条約を締結するのは内閣で、締結には事前か事後に国会の承認が要る。",
+                    "条約を締結するのは国会で、天皇は国事行為として条約を公布する。",
+                    "条約の承認は国会が行い、両議院の議決が異なるときは参議院の議決による。",
+                    "条約の承認は国会が行い、そのうえで国民投票で過半数の賛成を必要とする。"
+                  ],
+                  "answer": 1,
+                  "explanation": "日本国憲法第73条は、内閣の事務として条約を締結することを挙げ、事前に、時宜によっては事後に、国会の承認を経ることを必要とすると定めている。1は、条約の公布は天皇の国事行為（第7条）。3は、条約を締結するのは内閣（第73条）。4は、条約の承認では、衆議院の議決が国会の議決となる場合がある（第61条が第60条第2項を準用）。5は、国民投票は憲法改正の承認の手続き（第96条）。日本は2026年12月、カザフスタンと航空協定に実質合意し、モンゴルとは租税条約の締結交渉を始めた。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "section": "zatsugaku",
+          "stories": [
+            {
+              "id": "2026-12-10-thu-zatsugaku-01",
+              "headline": "日本とイタリアの条約",
+              "sources": [
+                {
+                  "title": "イタリア共和国 基礎データ（2026年12月9日に確認）",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/area/italy/data.html",
+                  "retrievedOn": "2026-12-09"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-nichii-jouyaku-jun-001",
+                  "kind": "order",
+                  "level": 2,
+                  "prompt": "日本とイタリアの間で結ばれた次の条約・協定を、結ばれた年の早い順に並べよ。",
+                  "choices": [
+                    "修好《しゅうこう》通商条約",
+                    "通商航海条約",
+                    "文化協定",
+                    "航空協定"
+                  ],
+                  "answer": 0,
+                  "explanation": "外務省によると、日本とイタリアの間では、修好通商条約（1866年）、通商航海条約（1913年）、文化協定（1955年）、航空協定（1962年）などが結ばれている。2026年は、日伊の外交関係の樹立から160周年にあたる。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "2026-12-10-thu-sougou-01-q1",
+        "common-jinken-day-001",
+        "2026-12-10-thu-keizai-01-q1",
+        "common-kokusai-jinken-kiyaku-001",
+        "2026-12-10-thu-kokusai-01-q1",
+        "common-kakugi-001",
+        "2026-12-10-thu-sougou-01-q2",
+        "2026-12-10-thu-shakai-01-q1",
+        "2026-12-10-thu-kokusai-02-q1",
+        "common-rachi-higaisha-nin-001",
+        "common-nichii-jouyaku-jun-001",
+        "common-jouyaku-kenpo-001"
       ]
     }
   ],
@@ -17729,6 +18262,19 @@
           "publisher": "外務省",
           "url": "https://www.mofa.go.jp/mofaj/gaiko/kaku/ctbt/gaiyo.html",
           "retrievedOn": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "sozei-jouyaku",
+      "term": "租税条約",
+      "definition": "二重課税の除去と、脱税・租税回避の防止を主な内容とする、国と国との条約。課税関係を安定させ、二国間の健全な投資・経済交流を促す。",
+      "sources": [
+        {
+          "title": "租税条約に関する資料（2026年12月9日に確認）",
+          "publisher": "財務省",
+          "url": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/index.htm",
+          "retrievedOn": "2026-12-09"
         }
       ]
     }
