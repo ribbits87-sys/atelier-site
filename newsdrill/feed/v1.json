@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-09T17:13:57+09:00",
+  "generatedAt": "2026-12-13T23:24:13+09:00",
   "issues": [
     {
       "id": "2026-10-23-fri",
@@ -6925,6 +6925,590 @@
         "common-rachi-higaisha-nin-001",
         "common-nichii-jouyaku-jun-001",
         "common-jouyaku-kenpo-001"
+      ]
+    },
+    {
+      "id": "2026-12-14-mon",
+      "number": 16,
+      "kind": "regular",
+      "publishAt": "2026-12-14T06:30:00+09:00",
+      "covers": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "pages": [
+        {
+          "number": 1,
+          "section": "sougou",
+          "stories": [
+            {
+              "id": "2026-12-14-mon-sougou-01",
+              "headline": "安保3文書へ 総理が指示",
+              "eventOn": "2026-12-11",
+              "field": "seiji",
+              "body": "高市早苗内閣総理大臣は2026年12月11日、安保関連三文書の策定に向けた対応を、官房長官や財務大臣、防衛大臣、自由民主党と日本維新の会の幹部に指示し、記者会見で説明した。防衛力整備計画は5年間の計画の規模を66兆3,000億円程度とし、安全保障基盤の強化と防衛力の変革の取り組みを合わせると、5年間で90兆円程度になる見込みだとした。",
+              "sources": [
+                {
+                  "title": "高市内閣総理大臣記者会見（2026年12月11日）",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/105/statement/2026/1211kaiken.html",
+                  "publishedOn": "2026-12-11",
+                  "retrievedOn": "2026-12-13"
+                },
+                {
+                  "title": "国家安全保障戦略について",
+                  "publisher": "内閣官房",
+                  "url": "https://www.cas.go.jp/jp/siryou/221216anzenhoshou.html",
+                  "retrievedOn": "2026-12-13"
+                }
+              ],
+              "terms": [
+                "anpo-sanbunsho"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-14-mon-sougou-01-q1",
+                  "kind": "multi",
+                  "level": 2,
+                  "prompt": "2026年12月11日に高市総理大臣が策定に向けた対応を指示した「安保関連三文書」に当たるものを、すべて選べ。",
+                  "choices": [
+                    "国家安全保障戦略",
+                    "防衛計画の大綱",
+                    "国家防衛戦略",
+                    "防衛白書",
+                    "防衛力整備計画"
+                  ],
+                  "answer": 0,
+                  "answers": [
+                    0,
+                    2,
+                    4
+                  ],
+                  "explanation": "安保関連三文書は、国家安全保障戦略・国家防衛戦略・防衛力整備計画の3つで、2022年12月16日に国家安全保障会議と閣議で決定された。防衛計画の大綱（2018年12月にも決定）と防衛白書は、三文書には入らない。",
+                  "sources": [
+                    {
+                      "title": "国家安全保障戦略について",
+                      "publisher": "内閣官房",
+                      "url": "https://www.cas.go.jp/jp/siryou/221216anzenhoshou.html",
+                      "retrievedOn": "2026-12-13"
+                    },
+                    {
+                      "title": "高市内閣総理大臣記者会見（2026年12月11日）",
+                      "publisher": "首相官邸",
+                      "url": "https://www.kantei.go.jp/jp/105/statement/2026/1211kaiken.html",
+                      "publishedOn": "2026-12-11",
+                      "retrievedOn": "2026-12-13"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-mon-sougou-02",
+              "headline": "重要土地法の改正が成立",
+              "eventOn": "2026-12-11",
+              "field": "seiji",
+              "body": "重要な施設の周辺や国境離島などの土地の利用を調べ、規制する法律（重要土地等調査法）の改正法が、2026年12月11日の参議院本会議で可決され、成立した。注視区域を指定できる重要施設に皇居や国会議事堂、首相官邸などを加え、新たに設ける規制区域では、土地や建物の所有権を移すときに内閣総理大臣の許可が要るとした。",
+              "sources": [
+                {
+                  "title": "議案情報 重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律の一部を改正する法律案（第222回国会 閣法第18号）",
+                  "publisher": "参議院",
+                  "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222018.htm",
+                  "retrievedOn": "2026-12-13"
+                },
+                {
+                  "title": "重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律の一部を改正する法律案 要旨",
+                  "publisher": "参議院",
+                  "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/580222180.pdf",
+                  "retrievedOn": "2026-12-13"
+                }
+              ],
+              "terms": [
+                "chushi-kuiki"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-14-mon-sougou-02-q1",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "2026年12月11日に成立した重要土地等調査法の改正で新しく設ける規制区域では、土地や建物の所有権を移すときに、内閣総理大臣の許可が要る。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "改正で新しく設ける規制区域では、土地や建物の所有権を移すときに内閣総理大臣の許可が要り、外国の政府などに移すときは、原則として許可しないとした。あわせて、周りを注視区域に指定できる重要施設に、皇居、国会議事堂、内閣総理大臣官邸、危機管理を担う行政機関の庁舎が加わった。",
+                  "sources": [
+                    {
+                      "title": "重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律の一部を改正する法律案 要旨",
+                      "publisher": "参議院",
+                      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/580222180.pdf",
+                      "retrievedOn": "2026-12-13"
+                    },
+                    {
+                      "title": "議案情報 重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律の一部を改正する法律案（第222回国会 閣法第18号）",
+                      "publisher": "参議院",
+                      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222018.htm",
+                      "retrievedOn": "2026-12-13"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "section": "keizai",
+          "stories": [
+            {
+              "id": "2026-12-14-mon-keizai-01",
+              "headline": "実質的支配者 届け出制に",
+              "eventOn": "2026-12-11",
+              "body": "法人を実質的に支配する人（実質的支配者）の情報を国が把握するための法律が、2026年12月11日の参議院本会議で可決され、成立した。上場会社などを除く法人は、実質的支配者の氏名や住所などを法務大臣に届け出る。法人格や信託が違法に使われることを防ぐのがねらいで、法務大臣は届け出をもとに情報のファイルを作る。",
+              "sources": [
+                {
+                  "title": "議案情報 法人等の実質的支配者に係る情報の把握等に関する法律案（第222回国会 閣法第19号）",
+                  "publisher": "参議院",
+                  "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222019.htm",
+                  "retrievedOn": "2026-12-13"
+                },
+                {
+                  "title": "法人等の実質的支配者に係る情報の把握等に関する法律案 要旨",
+                  "publisher": "参議院",
+                  "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/580222190.pdf",
+                  "retrievedOn": "2026-12-13"
+                },
+                {
+                  "title": "法人等の実質的支配者に係る情報の把握等に関する法律案（提出法律案）",
+                  "publisher": "参議院",
+                  "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/t0802220192220.pdf",
+                  "retrievedOn": "2026-12-13"
+                }
+              ],
+              "terms": [
+                "jisshitsuteki-shihaisha"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-14-mon-keizai-01-q1",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "2026年12月11日に成立した法律で、法人は、その法人を実質的に支配する人（実質的支配者）の氏名や住所などを、だれに届け出ることになったか。",
+                  "choices": [
+                    "国税庁長官",
+                    "金融庁長官",
+                    "内閣総理大臣",
+                    "法務大臣"
+                  ],
+                  "answer": 3,
+                  "explanation": "上場会社などを除く法人は、実質的支配者の氏名や住所などを法務大臣に届け出る。法務大臣は、届け出をもとに「実質的支配者情報ファイル」を作り、国や地方公共団体の機関などは、決まった条件のもとで閲覧などを求めることができる。施行は、一部を除き、公布から1年6か月以内に政令で決める日。",
+                  "sources": [
+                    {
+                      "title": "法人等の実質的支配者に係る情報の把握等に関する法律案 要旨",
+                      "publisher": "参議院",
+                      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/580222190.pdf",
+                      "retrievedOn": "2026-12-13"
+                    },
+                    {
+                      "title": "議案情報 法人等の実質的支配者に係る情報の把握等に関する法律案（第222回国会 閣法第19号）",
+                      "publisher": "参議院",
+                      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222019.htm",
+                      "retrievedOn": "2026-12-13"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "section": "kokusai",
+          "stories": [
+            {
+              "id": "2026-12-14-mon-kokusai-01",
+              "headline": "イスラエル 新首相が就任",
+              "eventOn": "2026-12-10",
+              "body": "イスラエルで2026年12月10日、議会での信任投票を経て、ガディ・アイゼンコット氏が首相に就任した。高市総理大臣は祝意を表す書簡を送り、2027年に外交関係の樹立から75周年を迎えることに向けて、首脳どうしを含めて、さまざまな段階で協力を話し合いたいと伝えた。",
+              "sources": [
+                {
+                  "title": "高市総理大臣発ガディ・アイゼンコット・イスラエル首相宛祝辞の発出",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/105/discourse/20261211message2.html",
+                  "publishedOn": "2026-12-11",
+                  "retrievedOn": "2026-12-13"
+                }
+              ],
+              "terms": [],
+              "questions": [
+                {
+                  "id": "2026-12-14-mon-kokusai-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月10日に、議会での信任投票を経て、ガディ・アイゼンコット氏が首相に就任した国はどこか。",
+                  "choices": [
+                    "サウジアラビア",
+                    "エジプト",
+                    "イスラエル",
+                    "ヨルダン"
+                  ],
+                  "answer": 2,
+                  "explanation": "ガディ・アイゼンコット氏は、2026年12月10日にイスラエル議会での信任投票を経て、イスラエルの首相に就任した。高市総理大臣は祝意を表す書簡を送ったことを、12月11日に首相官邸が公表した。",
+                  "sources": [
+                    {
+                      "title": "高市総理大臣発ガディ・アイゼンコット・イスラエル首相宛祝辞の発出",
+                      "publisher": "首相官邸",
+                      "url": "https://www.kantei.go.jp/jp/105/discourse/20261211message2.html",
+                      "publishedOn": "2026-12-11",
+                      "retrievedOn": "2026-12-13"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "section": "kagaku",
+          "stories": [
+            {
+              "id": "2026-12-14-mon-kagaku-01",
+              "headline": "核融合の推進法が成立",
+              "eventOn": "2026-12-11",
+              "body": "フュージョンエネルギーの研究開発と利用を進める法律が、2026年12月11日の参議院本会議で可決され、成立した。衆議院の経済産業委員長が提出した法律案で、政府にフュージョンエネルギー基本計画を定めることを求め、フュージョン装置には原子炉などを規制する法律を適用しないとした。",
+              "sources": [
+                {
+                  "title": "議案情報 フュージョンエネルギーの研究開発及び利用の推進に関する法律案（第222回国会 衆法第4号）",
+                  "publisher": "参議院",
+                  "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090222004.htm",
+                  "retrievedOn": "2026-12-13"
+                },
+                {
+                  "title": "フュージョンエネルギーの研究開発及び利用の推進に関する法律案 要旨",
+                  "publisher": "参議院",
+                  "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/59022240.pdf",
+                  "retrievedOn": "2026-12-13"
+                }
+              ],
+              "terms": [],
+              "questions": [
+                {
+                  "id": "2026-12-14-mon-kagaku-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月11日に、研究開発と利用を進める法律が成立した「フュージョンエネルギー」は、どのような反応で生まれるエネルギーか。",
+                  "choices": [
+                    "原子核の分裂（核分裂）",
+                    "原子核の崩壊（放射性崩壊）",
+                    "原子核の融合（核融合）",
+                    "物質の燃焼（化学反応）"
+                  ],
+                  "answer": 2,
+                  "explanation": "フュージョンエネルギーは、核融合で生まれるエネルギー。核融合は、質量の小さい原子核どうしが融合して別の重い原子核に変わるときに、とても大きなエネルギーが出る反応。成立した法律は、フュージョン装置には、原子炉などを規制する法律を適用しないとした。",
+                  "sources": [
+                    {
+                      "title": "核融合について",
+                      "publisher": "自然科学研究機構 核融合科学研究所",
+                      "url": "https://www.nifs.ac.jp/about/fusion.html",
+                      "retrievedOn": "2026-12-13"
+                    },
+                    {
+                      "title": "フュージョンエネルギーの研究開発及び利用の推進に関する法律案 要旨",
+                      "publisher": "参議院",
+                      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/59022240.pdf",
+                      "retrievedOn": "2026-12-13"
+                    }
+                  ]
+                },
+                {
+                  "id": "2026-12-14-mon-kagaku-01-q2",
+                  "kind": "choice",
+                  "level": 3,
+                  "prompt": "2026年12月時点の、核融合とフュージョンエネルギーに関する記述として、最も妥当なのはどれか。",
+                  "choices": [
+                    "地上で核融合の反応を起こすには、燃料を十分に冷やして、原子核の動きを止める必要がある。",
+                    "核融合の燃料として考えられている重水素と三重水素は、どちらもヘリウムの同位体である。",
+                    "太陽の内部では、ウランなどの原子核が分裂する反応で、エネルギーが生まれている。",
+                    "国際熱核融合実験炉（ITER）は、日本やEUなどの国際協力で、フランスに建設が進められている。",
+                    "2026年12月11日に成立したフュージョンエネルギーの推進の法律は、内閣が国会に提出した法律案である。"
+                  ],
+                  "answer": 3,
+                  "explanation": "ITERは、日本やEUなどが参加する国際協力の核融合実験炉で、フランス南部のサン・ポール・レ・デュランスに建設が進められている。核融合の反応を起こすには、原子核を高速でぶつけ、高温のプラズマの状態で閉じ込める必要がある。重水素と三重水素は水素の同位体で、太陽の内部では4つの水素からヘリウムができる核融合が起きている。推進の法律は、衆議院の経済産業委員長が提出した法律案（議員立法）である。",
+                  "sources": [
+                    {
+                      "title": "ITERの建設地",
+                      "publisher": "量子科学技術研究開発機構（ITER日本国内機関）",
+                      "url": "https://www.fusion.qst.go.jp/ITER/iter/page1_5.html",
+                      "retrievedOn": "2026-12-13"
+                    },
+                    {
+                      "title": "ITERの目標と経緯",
+                      "publisher": "量子科学技術研究開発機構（ITER日本国内機関）",
+                      "url": "https://www.fusion.qst.go.jp/ITER/iter/page1_2.html",
+                      "retrievedOn": "2026-12-13"
+                    },
+                    {
+                      "title": "核融合について",
+                      "publisher": "自然科学研究機構 核融合科学研究所",
+                      "url": "https://www.nifs.ac.jp/about/fusion.html",
+                      "retrievedOn": "2026-12-13"
+                    },
+                    {
+                      "title": "議案情報 フュージョンエネルギーの研究開発及び利用の推進に関する法律案（第222回国会 衆法第4号）",
+                      "publisher": "参議院",
+                      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090222004.htm",
+                      "retrievedOn": "2026-12-13"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-mon-kagaku-02",
+              "headline": "ノーベル賞 授賞式",
+              "eventOn": "2026-12-10",
+              "body": "ノーベル賞の授賞式が2026年12月10日に開かれた。物理学・化学・生理学医学・文学・経済学の各賞はスウェーデンのストックホルムで、平和賞はノルウェーのオスロで贈られた。化学賞は、東京理科大学の｜硤合《そあい》｜憲三《けんそう》名誉教授らが受けた。",
+              "sources": [
+                {
+                  "title": "Nobel Prize award ceremony 2026",
+                  "publisher": "Nobel Prize Outreach（Nobel Prize）",
+                  "url": "https://www.nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026/",
+                  "retrievedOn": "2026-12-13"
+                },
+                {
+                  "title": "Nobel Peace Prize award ceremony 2026",
+                  "publisher": "Nobel Prize Outreach（Nobel Prize）",
+                  "url": "https://www.nobelprize.org/ceremonies/nobel-peace-prize-award-ceremony-2026/",
+                  "retrievedOn": "2026-12-13"
+                },
+                {
+                  "title": "Press release: The Nobel Prize in Chemistry 2026",
+                  "publisher": "The Royal Swedish Academy of Sciences（Nobel Prize）",
+                  "url": "https://www.nobelprize.org/prizes/chemistry/2026/press-release/",
+                  "publishedOn": "2026-10-07",
+                  "retrievedOn": "2026-12-13"
+                }
+              ],
+              "terms": [],
+              "questions": [
+                {
+                  "id": "2026-12-14-mon-kagaku-02-q1",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "2026年12月10日に開かれたノーベル化学賞の授賞式は、ノルウェーのオスロで行われた。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "物理学・化学・生理学医学・文学・経済学の各賞の授賞式は、スウェーデンのストックホルムのコンサートホールで行われた。オスロ（ノルウェー）で行われるのは、平和賞の授賞式。化学賞は、東京理科大学の｜硤合《そあい》｜憲三《けんそう》名誉教授らが受けた。",
+                  "sources": [
+                    {
+                      "title": "Nobel Prize award ceremony 2026",
+                      "publisher": "Nobel Prize Outreach（Nobel Prize）",
+                      "url": "https://www.nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026/",
+                      "retrievedOn": "2026-12-13"
+                    },
+                    {
+                      "title": "Nobel Peace Prize award ceremony 2026",
+                      "publisher": "Nobel Prize Outreach（Nobel Prize）",
+                      "url": "https://www.nobelprize.org/ceremonies/nobel-peace-prize-award-ceremony-2026/",
+                      "retrievedOn": "2026-12-13"
+                    },
+                    {
+                      "title": "Press release: The Nobel Prize in Chemistry 2026",
+                      "publisher": "The Royal Swedish Academy of Sciences（Nobel Prize）",
+                      "url": "https://www.nobelprize.org/prizes/chemistry/2026/press-release/",
+                      "publishedOn": "2026-10-07",
+                      "retrievedOn": "2026-12-13"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "common": [
+        {
+          "number": 1,
+          "section": "joushiki",
+          "stories": [
+            {
+              "id": "2026-12-14-mon-joushiki-01",
+              "headline": "国家安全保障会議",
+              "sources": [
+                {
+                  "title": "国家安全保障会議設置法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/361AC0000000071",
+                  "retrievedOn": "2026-12-13"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-nsc-gichou-001",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "2026年12月時点の国家安全保障会議設置法で、国家安全保障会議の議長は、内閣総理大臣が務めると定められている。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "国家安全保障会議は、国の安全保障に関する重要なことを話し合う機関として、内閣に置かれている。国家安全保障会議設置法は、議長に内閣総理大臣を充てると定めている。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-mon-joushiki-02",
+              "headline": "国会法と法律案",
+              "sources": [
+                {
+                  "title": "国会法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/322AC1000000079",
+                  "retrievedOn": "2026-12-13"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-kokkaihou-hatsugi-001",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "2026年12月時点の国会法で、衆議院議員が法律案を発議するには、原則として何人以上の議員の賛成が要るとされているか。",
+                  "choices": [
+                    "10人",
+                    "20人",
+                    "50人",
+                    "100人"
+                  ],
+                  "answer": 1,
+                  "explanation": "国会法は、議員が議案を発議するには、衆議院では20人以上、参議院では10人以上の議員の賛成が要ると定めている。予算を伴う法律案は、衆議院で50人以上、参議院で20人以上の賛成が要る。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-mon-joushiki-03",
+              "headline": "財政投融資",
+              "sources": [
+                {
+                  "title": "財政投融資の概要2026",
+                  "publisher": "財務省",
+                  "url": "https://www.mof.go.jp/policy/filp/publication/filp_overview/FILP_overview2026.pdf",
+                  "retrievedOn": "2026-12-13"
+                },
+                {
+                  "title": "高市内閣総理大臣記者会見（2026年12月11日）",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/105/statement/2026/1211kaiken.html",
+                  "publishedOn": "2026-12-11",
+                  "retrievedOn": "2026-12-13"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-zaito-001",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "財政投融資は、一般会計の補助金と同じように、渡し切りの資金を供給するしくみである。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "財政投融資は、税財源によらず、国債の一種である財投債を発行して集めた資金などを財源とする、国による投融資の活動。供給するのは、原資の回収を前提とした「有償資金」で、一般会計の補助金のような、渡し切りの「無償資金」とは違う。2026年12月11日の会見で、高市総理大臣は、防衛力の変革に向けて、新たな法人への財政投融資なども使うと述べた。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-mon-joushiki-04",
+              "headline": "日本銀行",
+              "sources": [
+                {
+                  "title": "日本銀行法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/409AC0000000089",
+                  "retrievedOn": "2026-12-13"
+                },
+                {
+                  "title": "通貨及び金融の調節に関する報告書（2026年12月）",
+                  "publisher": "日本銀行",
+                  "url": "https://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+                  "publishedOn": "2026-12-11",
+                  "retrievedOn": "2026-12-13"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-boj-houkoku-001",
+                  "kind": "choice",
+                  "level": 3,
+                  "prompt": "2026年12月時点の日本銀行法の定めに関する記述として、最も妥当なのはどれか。",
+                  "choices": [
+                    "日本銀行の金融政策は、内閣総理大臣が開く閣議で決められている。",
+                    "日本銀行は、金融政策の内容などの報告書を作り、国会に出すことになっている。",
+                    "お札として使われている日本銀行券は、財務省が発行している。",
+                    "日本銀行の総裁は、国会議員の中から、国会の議決で指名されて就く。",
+                    "日本銀行の政策委員会は、総裁と2人の副総裁の合わせて3人で組織される。"
+                  ],
+                  "answer": 1,
+                  "explanation": "日本銀行法は、日本銀行がおおむね6か月に1回、政策委員会で決めた金融政策の内容などの報告書を作り、財務大臣を経由して国会に出すと定めている。日本銀行は2026年12月にも、この定めにもとづく報告書を出した。金融政策は政策委員会の議決で決め、政策委員会は総裁・副総裁2人・審議委員6人の9人で組織する。銀行券は日本銀行が発行し、総裁は両議院の同意を得て内閣が任命する。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "section": "zatsugaku",
+          "stories": [
+            {
+              "id": "2026-12-14-mon-zatsugaku-01",
+              "headline": "今年の漢字",
+              "sources": [
+                {
+                  "title": "「今年の漢字®」について（2026年12月13日に確認）",
+                  "publisher": "日本漢字能力検定協会",
+                  "url": "https://www.kanken.or.jp/kotoshinokanji/about/",
+                  "retrievedOn": "2026-12-13"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-kotoshi-kanji-001",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "1年の世相を表す漢字一字を全国から募る「今年の漢字」で、1位の字が毎年｜揮毫《きごう》されて発表される京都の寺はどこか。",
+                  "choices": [
+                    "｜清水寺《きよみずでら》",
+                    "｜鹿苑寺《ろくおんじ》（金閣）",
+                    "｜慈照寺《じしょうじ》（銀閣）",
+                    "東寺"
+                  ],
+                  "answer": 0,
+                  "explanation": "「今年の漢字」は、日本漢字能力検定協会が1995年から行っている。毎年12月12日ごろ、1位の字を京都の清水寺で揮毫して発表する。12月12日は、「いい字一字」の語呂合わせで協会が定めた「漢字の日」。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "2026-12-14-mon-sougou-01-q1",
+        "common-nsc-gichou-001",
+        "2026-12-14-mon-sougou-02-q1",
+        "2026-12-14-mon-keizai-01-q1",
+        "common-kokkaihou-hatsugi-001",
+        "2026-12-14-mon-kokusai-01-q1",
+        "common-zaito-001",
+        "2026-12-14-mon-kagaku-01-q1",
+        "2026-12-14-mon-kagaku-02-q1",
+        "common-kotoshi-kanji-001",
+        "2026-12-14-mon-kagaku-01-q2",
+        "common-boj-houkoku-001"
       ]
     }
   ],
@@ -18275,6 +18859,45 @@
           "publisher": "財務省",
           "url": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/index.htm",
           "retrievedOn": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "anpo-sanbunsho",
+      "term": "安保関連三文書",
+      "definition": "国家安全保障戦略・国家防衛戦略・防衛力整備計画の3つの文書。2022年12月16日に、国家安全保障会議と閣議で決定された。",
+      "sources": [
+        {
+          "title": "国家安全保障戦略について",
+          "publisher": "内閣官房",
+          "url": "https://www.cas.go.jp/jp/siryou/221216anzenhoshou.html",
+          "retrievedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "chushi-kuiki",
+      "term": "注視区域（重要土地等調査法）",
+      "definition": "自衛隊の施設などの重要施設の敷地の周りおおむね1,000メートルの区域や国境離島などの区域で、内閣総理大臣が指定し、土地や建物の利用の状況を調べる区域。",
+      "sources": [
+        {
+          "title": "重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律",
+          "publisher": "e-Gov 法令検索（デジタル庁）",
+          "url": "https://laws.e-gov.go.jp/law/503AC0000000084",
+          "retrievedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "jisshitsuteki-shihaisha",
+      "term": "実質的支配者",
+      "definition": "法人を実質的に支配する人。2026年12月11日に成立した法律では、資本多数決法人の場合、議決権の総数の4分の1を超える議決権を、直接または間接に持っていると認められる人などをいう。",
+      "sources": [
+        {
+          "title": "法人等の実質的支配者に係る情報の把握等に関する法律案 要旨",
+          "publisher": "参議院",
+          "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/580222190.pdf",
+          "retrievedOn": "2026-12-13"
         }
       ]
     }
