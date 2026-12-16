@@ -13892,6 +13892,9 @@
     <xhtml:link rel="alternate" hreflang="my" href="https://atelier.thehaven.jp/kaigodrill/my/practice/"/>
   </url>
   <url>
+    <loc>https://atelier.thehaven.jp/kaigodrill/teachers/</loc>
+  </url>
+  <url>
     <loc>https://atelier.thehaven.jp/kaigodrill/privacy/</loc>
   </url>
   <url>
@@ -13967,6 +13970,9 @@
   </url>
   <url>
     <loc>https://atelier.thehaven.jp/newsdrill/practice/</loc>
+  </url>
+  <url>
+    <loc>https://atelier.thehaven.jp/newsdrill/issues/16/</loc>
   </url>
   <url>
     <loc>https://atelier.thehaven.jp/newsdrill/issues/15/</loc>

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-13T23:24:13+09:00",
+  "generatedAt": "2026-12-16T16:26:32+09:00",
   "issues": [
     {
       "id": "2026-10-23-fri",
@@ -7509,6 +7509,572 @@
         "common-kotoshi-kanji-001",
         "2026-12-14-mon-kagaku-01-q2",
         "common-boj-houkoku-001"
+      ]
+    },
+    {
+      "id": "2026-12-17-thu",
+      "number": 17,
+      "kind": "regular",
+      "publishAt": "2026-12-17T06:30:00+09:00",
+      "covers": {
+        "from": "2026-12-14",
+        "to": "2026-12-16"
+      },
+      "pages": [
+        {
+          "number": 1,
+          "section": "sougou",
+          "stories": [
+            {
+              "id": "2026-12-17-thu-sougou-01",
+              "headline": "飲食料品の減税法が成立",
+              "eventOn": "2026-12-14",
+              "field": "seiji",
+              "body": "飲食料品の消費税率を引き下げる法律が、2026年12月14日の参議院本会議で可決され、成立した。11日の参議院の特別委員会では否決されていたが、本会議では賛成126票、反対117票だった。2027年4月1日から2年間、税率を地方消費税と合わせて1％とし、働く人の負担を軽くする支援金の支給も定めた。",
+              "sources": [
+                {
+                  "title": "議案情報 租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律案（第222回国会 閣法第1号）",
+                  "publisher": "参議院",
+                  "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222001.htm",
+                  "retrievedOn": "2026-12-16"
+                },
+                {
+                  "title": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律案 要旨",
+                  "publisher": "参議院",
+                  "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/58022210.pdf",
+                  "retrievedOn": "2026-12-16"
+                },
+                {
+                  "title": "本会議投票結果 租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律案（2026年12月14日）",
+                  "publisher": "参議院",
+                  "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/vote/222/222-1214-v001.htm",
+                  "publishedOn": "2026-12-14",
+                  "retrievedOn": "2026-12-16"
+                }
+              ],
+              "terms": [
+                "shuugyousha-shienkin"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-17-thu-sougou-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月14日に成立した法律で、飲食料品の消費税率が引き下げられるのは、いつからか。",
+                  "choices": [
+                    "2027年1月",
+                    "2027年4月",
+                    "2027年10月",
+                    "2028年4月"
+                  ],
+                  "answer": 1,
+                  "explanation": "飲食料品の消費税率は、2027年4月1日から2029年3月31日までの2年間、地方消費税と合わせて1％に引き下げられる。",
+                  "sources": [
+                    {
+                      "title": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律案 要旨",
+                      "publisher": "参議院",
+                      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/58022210.pdf",
+                      "retrievedOn": "2026-12-16"
+                    }
+                  ]
+                },
+                {
+                  "id": "2026-12-17-thu-sougou-01-q2",
+                  "kind": "choice",
+                  "level": 3,
+                  "prompt": "2026年12月14日に成立した、飲食料品の消費税率を引き下げる法律に関する記述として、最も妥当なのはどれか。",
+                  "choices": [
+                    "国会議員が法律案を提出した、議員立法によるものである。",
+                    "参議院の特別委員会で否決されたが、参議院の本会議で可決されて成立した。",
+                    "参議院の本会議で否決されたため、衆議院で出席議員の3分の2以上の多数で再び可決して成立した。",
+                    "財源は、特例公債（赤字国債）を発行してまかなうとした。"
+                  ],
+                  "answer": 1,
+                  "explanation": "参議院の特別委員会は12月11日に否決したが、14日の参議院の本会議で可決され、成立した。衆議院での再可決によるものではない。法律案は内閣が提出した。財源は、特例公債に頼らず、歳出と歳入の見直しで確保するとした。",
+                  "sources": [
+                    {
+                      "title": "議案情報 租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律案（第222回国会 閣法第1号）",
+                      "publisher": "参議院",
+                      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222001.htm",
+                      "retrievedOn": "2026-12-16"
+                    },
+                    {
+                      "title": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律案 要旨",
+                      "publisher": "参議院",
+                      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/58022210.pdf",
+                      "retrievedOn": "2026-12-16"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "section": "keizai",
+          "stories": [
+            {
+              "id": "2026-12-17-thu-keizai-01",
+              "headline": "短観 大企業の業況が改善",
+              "eventOn": "2026-12-14",
+              "body": "日本銀行は2026年12月14日、12月の短観を公表した。大企業の製造業の業況判断DIはプラス27で、9月の調査から3ポイント上がった。大企業の非製造業はプラス36で、1ポイント上がった。",
+              "sources": [
+                {
+                  "title": "短観（概要）―2026年12月―（第211回 全国企業短期経済観測調査）",
+                  "publisher": "日本銀行",
+                  "url": "https://www.boj.or.jp/statistics/tk/gaiyo/2026/tka2612.pdf",
+                  "publishedOn": "2026-12-14",
+                  "retrievedOn": "2026-12-16"
+                }
+              ],
+              "terms": [
+                "tankan",
+                "gyoukyou-di"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-17-thu-keizai-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "企業に業況などをたずねる統計調査「短観」（全国企業短期経済観測調査）を行い、公表しているのはどこか。",
+                  "choices": [
+                    "日本銀行",
+                    "内閣府",
+                    "財務省",
+                    "経済産業省"
+                  ],
+                  "answer": 0,
+                  "explanation": "短観は、日本銀行が全国の企業に、自社の業況（収益を中心とした全般的な状況）などをたずねる統計調査。2026年12月14日に公表された12月の調査では、大企業の製造業の業況判断DI（業況が「良い」と答えた企業の割合から「悪い」と答えた企業の割合を引いた値）がプラス27で、9月の調査より3ポイント上がった。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-thu-keizai-02",
+              "headline": "11月の貿易 赤字続く",
+              "eventOn": "2026-12-16",
+              "body": "財務省は2026年12月16日、11月分の貿易統計（速報）を公表し、輸出額は10兆8,296億円で、前年の同じ月より11.5％増えた。輸入額は12兆462億円で、原油や液化天然ガスなどが増え、27.5％の増加だった。輸出から輸入を差し引いた額は1兆2,166億円の赤字で、赤字は7か月続いた。",
+              "sources": [
+                {
+                  "title": "令和8年11月分貿易統計（速報）の概要",
+                  "publisher": "財務省",
+                  "url": "https://www.customs.go.jp/toukei/shinbun/trade-st/gaiyo2026_11.pdf",
+                  "publishedOn": "2026-12-16",
+                  "retrievedOn": "2026-12-16"
+                }
+              ],
+              "terms": [
+                "boeki-toukei",
+                "boeki-sokuhou"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-17-thu-keizai-02-q1",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "貿易統計で、輸出額から輸入額を差し引いた額が赤字になるのは、輸入額が輸出額を上回ったときである。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "そのとおり。輸出額から輸入額を差し引いた額は、輸入額が輸出額を上回ると赤字、下回ると黒字になる。財務省が2026年12月16日に公表した11月分の速報では、原油や液化天然ガスなどの輸入が増え、差し引きは1兆2,166億円の赤字だった。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "section": "kokusai",
+          "stories": [
+            {
+              "id": "2026-12-17-thu-kokusai-01",
+              "headline": "G20首脳 米国に集まる",
+              "eventOn": "2026-12-14",
+              "body": "G20の首脳会議（サミット）が2026年12月14日と15日、アメリカのマイアミで開かれ、高市早苗内閣総理大臣が出席した。14日は「成長と規制緩和」、15日は「豊富なエネルギー／イノベーション」をテーマに話し合った。会議の最後に、次の議長国のイギリスへの引き継ぎが行われた。",
+              "sources": [
+                {
+                  "title": "G20マイアミ・サミット セッション1「成長と規制緩和」",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/ecm/epc/pageit_000001_00015.html",
+                  "publishedOn": "2026-12-14",
+                  "retrievedOn": "2026-12-16"
+                },
+                {
+                  "title": "G20マイアミ・サミット セッション2「豊富なエネルギー／イノベーション」",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/ecm/epc/pageit_000001_03408.html",
+                  "publishedOn": "2026-12-15",
+                  "retrievedOn": "2026-12-16"
+                }
+              ],
+              "terms": [
+                "g20"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-17-thu-kokusai-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月14日と15日に、G20サミット（首脳会議）が開かれた国はどこか。",
+                  "choices": [
+                    "ブラジル",
+                    "南アフリカ",
+                    "インド",
+                    "アメリカ"
+                  ],
+                  "answer": 3,
+                  "explanation": "2026年のG20サミットは、議長国のアメリカのマイアミで開かれ、高市総理大臣が出席した。インドは2023年、ブラジルは2024年、南アフリカは2025年の開催国。",
+                  "sources": [
+                    {
+                      "title": "G20マイアミ・サミット セッション1「成長と規制緩和」",
+                      "publisher": "外務省",
+                      "url": "https://www.mofa.go.jp/mofaj/ecm/epc/pageit_000001_00015.html",
+                      "publishedOn": "2026-12-14",
+                      "retrievedOn": "2026-12-16"
+                    },
+                    {
+                      "title": "G20マイアミ・サミット セッション2「豊富なエネルギー／イノベーション」",
+                      "publisher": "外務省",
+                      "url": "https://www.mofa.go.jp/mofaj/ecm/epc/pageit_000001_03408.html",
+                      "publishedOn": "2026-12-15",
+                      "retrievedOn": "2026-12-16"
+                    },
+                    {
+                      "title": "G20（金融世界経済に関する首脳会合）（2026年12月16日に確認）",
+                      "publisher": "外務省",
+                      "url": "https://www.mofa.go.jp/mofaj/gaiko/g20/index.html",
+                      "retrievedOn": "2026-12-16"
+                    }
+                  ]
+                },
+                {
+                  "id": "2026-12-17-thu-kokusai-01-q2",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "2026年の議長国アメリカから引き継いで、2027年のG20の議長国を務めるのはどこか。",
+                  "choices": [
+                    "韓国",
+                    "カナダ",
+                    "イギリス",
+                    "日本"
+                  ],
+                  "answer": 2,
+                  "explanation": "マイアミ・サミットの最後の会合で、2027年の議長国のイギリスへの引き継ぎが行われた。日本は2019年に大阪で開いた。",
+                  "sources": [
+                    {
+                      "title": "G20マイアミ・サミット セッション2「豊富なエネルギー／イノベーション」",
+                      "publisher": "外務省",
+                      "url": "https://www.mofa.go.jp/mofaj/ecm/epc/pageit_000001_03408.html",
+                      "publishedOn": "2026-12-15",
+                      "retrievedOn": "2026-12-16"
+                    },
+                    {
+                      "title": "G20（金融世界経済に関する首脳会合）（2026年12月16日に確認）",
+                      "publisher": "外務省",
+                      "url": "https://www.mofa.go.jp/mofaj/gaiko/g20/index.html",
+                      "retrievedOn": "2026-12-16"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "section": "shakai",
+          "stories": [
+            {
+              "id": "2026-12-17-thu-shakai-01",
+              "headline": "育成就労に航空分野",
+              "eventOn": "2026-12-15",
+              "body": "政府は2026年12月15日、外国人が働く「特定技能」と「育成就労」の制度の、分野ごとの運用の方針を一部変えることを閣議で決めた。育成就労の対象に、空港の地上業務（グランドハンドリング）を行う航空分野を新しく加えた。育成就労の制度は2027年4月1日に始まる。",
+              "sources": [
+                {
+                  "title": "特定技能の在留資格に係る制度の運用に関する方針及び育成就労に係る制度の運用に関する方針及び特定技能の在留資格に係る制度の運用に関する方針の一部変更について（令和8年12月15日閣議決定）",
+                  "publisher": "出入国在留管理庁",
+                  "url": "https://www.moj.go.jp/isa/applications/ssw/2026.12.15.kakugikettei_00001.html",
+                  "publishedOn": "2026-12-15",
+                  "retrievedOn": "2026-12-16"
+                },
+                {
+                  "title": "育成就労制度Q&A（2026年12月16日に確認）",
+                  "publisher": "出入国在留管理庁",
+                  "url": "https://www.moj.go.jp/isa/applications/faq/ikusei_qa_00002.html",
+                  "retrievedOn": "2026-12-16"
+                }
+              ],
+              "terms": [
+                "tokutei-ginou"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-17-thu-shakai-01-q1",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "外国人が日本で働きながら技能を身に付ける「育成就労」は、何という制度を発展的に解消して、2027年4月1日に始まるか。",
+                  "choices": [
+                    "技能実習",
+                    "特定技能",
+                    "ワーキング・ホリデー",
+                    "高度専門職"
+                  ],
+                  "answer": 0,
+                  "explanation": "育成就労は、技能実習の制度を発展的に解消してつくられた、人材の育成と確保を目的とする制度。人手不足の分野で3年間働きながら、特定技能1号の水準の技能を身に付ける。2026年12月15日の閣議決定で、対象に航空分野が加わった。",
+                  "sources": [
+                    {
+                      "title": "育成就労制度Q&A（2026年12月16日に確認）",
+                      "publisher": "出入国在留管理庁",
+                      "url": "https://www.moj.go.jp/isa/applications/faq/ikusei_qa_00002.html",
+                      "retrievedOn": "2026-12-16"
+                    },
+                    {
+                      "title": "特定技能の在留資格に係る制度の運用に関する方針及び育成就労に係る制度の運用に関する方針及び特定技能の在留資格に係る制度の運用に関する方針の一部変更について（令和8年12月15日閣議決定）",
+                      "publisher": "出入国在留管理庁",
+                      "url": "https://www.moj.go.jp/isa/applications/ssw/2026.12.15.kakugikettei_00001.html",
+                      "publishedOn": "2026-12-15",
+                      "retrievedOn": "2026-12-16"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "section": "bunka",
+          "stories": [
+            {
+              "id": "2026-12-17-thu-bunka-01",
+              "headline": "今年の漢字は「嵐」",
+              "eventOn": "2026-12-14",
+              "body": "日本漢字能力検定協会は2026年12月14日、2026年の「今年の漢字」が「嵐」に決まったと発表した。全国から寄せられた21万8,570票のうち、4万5,473票を集め、初めて1位になった。2位は「高」、3位は「雨」だった。",
+              "sources": [
+                {
+                  "title": "2026年「今年の漢字®」",
+                  "publisher": "日本漢字能力検定協会",
+                  "url": "https://www.kanken.or.jp/kotoshinokanji/former/2026.html",
+                  "publishedOn": "2026-12-14",
+                  "retrievedOn": "2026-12-16"
+                },
+                {
+                  "title": "「今年の漢字®」（2026年12月16日に確認）",
+                  "publisher": "日本漢字能力検定協会",
+                  "url": "https://www.kanken.or.jp/kotoshinokanji/",
+                  "retrievedOn": "2026-12-16"
+                }
+              ],
+              "terms": [],
+              "questions": [
+                {
+                  "id": "2026-12-17-thu-bunka-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月14日に発表された、2026年の「今年の漢字」はどれか。",
+                  "choices": [
+                    "熊",
+                    "高",
+                    "嵐",
+                    "雨"
+                  ],
+                  "answer": 2,
+                  "explanation": "「嵐」は21万8,570票のうち4万5,473票を集め、初めて1位になった。協会は、選ばれた理由に、アイドルグループ「嵐」の活動終了や、記録的な豪雨、値上げ、サイバー攻撃などを挙げた。2位は「高」、3位は「雨」。",
+                  "sources": [
+                    {
+                      "title": "2026年「今年の漢字®」",
+                      "publisher": "日本漢字能力検定協会",
+                      "url": "https://www.kanken.or.jp/kotoshinokanji/former/2026.html",
+                      "publishedOn": "2026-12-14",
+                      "retrievedOn": "2026-12-16"
+                    },
+                    {
+                      "title": "「今年の漢字®」（2026年12月16日に確認）",
+                      "publisher": "日本漢字能力検定協会",
+                      "url": "https://www.kanken.or.jp/kotoshinokanji/",
+                      "retrievedOn": "2026-12-16"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "common": [
+        {
+          "number": 1,
+          "section": "joushiki",
+          "stories": [
+            {
+              "id": "2026-12-17-thu-joushiki-01",
+              "headline": "国会の定足数",
+              "sources": [
+                {
+                  "title": "日本国憲法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION",
+                  "retrievedOn": "2026-12-16"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-teisokusuu-001",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "日本国憲法で、衆議院と参議院は、それぞれ総議員の過半数が出席しなければ、議事を開き議決することができないとされている。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "日本国憲法第56条は、両議院は、それぞれ総議員の3分の1以上の出席がなければ、議事を開き議決することができないと定めている。議事は、特別の定めがある場合を除いて、出席議員の過半数で決め、可否同数のときは議長が決める。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-thu-joushiki-02",
+              "headline": "国会の会期",
+              "sources": [
+                {
+                  "title": "国会法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/322AC1000000079",
+                  "retrievedOn": "2026-12-16"
+                },
+                {
+                  "title": "国会会期一覧（2026年12月16日に確認）",
+                  "publisher": "衆議院",
+                  "url": "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/kaiki.htm",
+                  "retrievedOn": "2026-12-16"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-kaiki-enchou-001",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "2026年12月時点の国会法で、臨時会（臨時国会）の会期は、2回まで延長することができる。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "国会法は、会期を延長できる回数を、常会は1回、特別会と臨時会は2回までと定めている。延長は両議院の一致の議決で決め、一致しないときは衆議院の議決による。2026年10月5日に召集された第222回国会（臨時会）は、69日間の会期が11日間延長された。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-thu-joushiki-03",
+              "headline": "消費税の使いみち",
+              "sources": [
+                {
+                  "title": "消費税法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/363AC0000000108",
+                  "retrievedOn": "2026-12-16"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-shouhizei-shito-001",
+                  "kind": "multi",
+                  "level": 2,
+                  "prompt": "2026年12月時点の消費税法で、国の消費税の収入を充てるとされている経費を、すべて選べ。",
+                  "choices": [
+                    "年金",
+                    "防衛",
+                    "医療",
+                    "介護",
+                    "公共事業",
+                    "少子化に対処するための施策"
+                  ],
+                  "answer": 0,
+                  "answers": [
+                    0,
+                    2,
+                    3,
+                    5
+                  ],
+                  "explanation": "消費税法は、消費税の収入を、地方交付税に充てる分のほか、毎年度、年金・医療・介護の社会保障給付と、少子化に対処するための施策に要する経費に充てると定めている。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-thu-joushiki-04",
+              "headline": "国債の原則",
+              "sources": [
+                {
+                  "title": "財政法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/322AC0000000034",
+                  "retrievedOn": "2026-12-16"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-kensetsu-kokusai-001",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "2026年12月時点の財政法で、国が、国会の議決を経た金額の範囲内で公債を発行して財源にできるとされているのは、何の経費か。",
+                  "choices": [
+                    "社会保障費",
+                    "公共事業費",
+                    "防衛費",
+                    "公務員の人件費"
+                  ],
+                  "answer": 1,
+                  "explanation": "財政法第4条は、国の歳出は、公債や借入金以外の歳入を財源にすることを原則とし、例外として、公共事業費・出資金・貸付金の財源については、国会の議決を経た金額の範囲内で公債を発行できると定めている。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-thu-joushiki-05",
+              "headline": "国際通貨基金（IMF）",
+              "sources": [
+                {
+                  "title": "IMFの概要（2026年12月16日に確認）",
+                  "publisher": "財務省",
+                  "url": "https://www.mof.go.jp/policy/international_policy/imf/gaiyou.htm",
+                  "retrievedOn": "2026-12-16"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-imf-001",
+                  "kind": "choice",
+                  "level": 3,
+                  "prompt": "2026年12月時点の、国際通貨基金（IMF）に関する記述として、最も妥当なのはどれか。",
+                  "choices": [
+                    "1990年代に、アジアなどの通貨危機に対応するために設立された。",
+                    "投票権は、出資した額にかかわらず、1国に1票ずつ割り当てられている。",
+                    "加盟国に資金は貸し付けるが、経済政策についての助言はしない。",
+                    "外貨が不足し、対外的な支払いに困った加盟国に、資金を貸し付ける。"
+                  ],
+                  "answer": 3,
+                  "explanation": "IMFは、外貨が不足して対外的な支払いが難しくなった加盟国に、その求めに応じて一時的に外貨を貸し付け、危機の克服を助ける。1944年の会議で調印された協定にもとづいて1945年12月に設立された。投票権は、基本的に出資の割当額（クォータ）に比例する。各国の経済や金融の情勢を見て、経済政策について助言することも役割の一つ。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "2026-12-17-thu-sougou-01-q1",
+        "common-teisokusuu-001",
+        "2026-12-17-thu-kokusai-01-q1",
+        "2026-12-17-thu-keizai-01-q1",
+        "common-shouhizei-shito-001",
+        "2026-12-17-thu-shakai-01-q1",
+        "2026-12-17-thu-sougou-01-q2",
+        "2026-12-17-thu-keizai-02-q1",
+        "common-kensetsu-kokusai-001",
+        "2026-12-17-thu-bunka-01-q1",
+        "2026-12-17-thu-kokusai-01-q2",
+        "common-kaiki-enchou-001",
+        "common-imf-001"
       ]
     }
   ],
@@ -18898,6 +19464,32 @@
           "publisher": "参議院",
           "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/580222190.pdf",
           "retrievedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "shuugyousha-shienkin",
+      "term": "就業者負担軽減支援金",
+      "definition": "2026年12月14日に成立した法律で定めた支援金。所得などの要件に当てはまる人に、年度を単位として支給する。額は、前年の所得や、扶養する児童の数などに応じて政令で定める。",
+      "sources": [
+        {
+          "title": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律案 要旨",
+          "publisher": "参議院",
+          "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/pdf/58022210.pdf",
+          "retrievedOn": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "tokutei-ginou",
+      "term": "特定技能",
+      "definition": "深刻な人手不足に対応するため、一定の専門性や技能を持ち、即戦力となる外国人を受け入れる制度。1号と2号がある。育成就労は、3年間の就労を通じて、特定技能1号の水準の技能を持つ人材を育てる制度。",
+      "sources": [
+        {
+          "title": "育成就労制度Q&A（2026年12月16日に確認）",
+          "publisher": "出入国在留管理庁",
+          "url": "https://www.moj.go.jp/isa/applications/faq/ikusei_qa_00002.html",
+          "retrievedOn": "2026-12-16"
         }
       ]
     }
