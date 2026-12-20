@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-16T16:26:32+09:00",
+  "generatedAt": "2026-12-20T15:33:33+09:00",
   "issues": [
     {
       "id": "2026-10-23-fri",
@@ -8075,6 +8075,600 @@
         "2026-12-17-thu-kokusai-01-q2",
         "common-kaiki-enchou-001",
         "common-imf-001"
+      ]
+    },
+    {
+      "id": "2026-12-21-mon",
+      "number": 18,
+      "kind": "regular",
+      "publishAt": "2026-12-21T06:30:00+09:00",
+      "covers": {
+        "from": "2026-12-17",
+        "to": "2026-12-20"
+      },
+      "pages": [
+        {
+          "number": 1,
+          "section": "sougou",
+          "stories": [
+            {
+              "id": "2026-12-21-mon-sougou-01",
+              "headline": "安保の三文書を改定",
+              "eventOn": "2026-12-18",
+              "field": "seiji",
+              "body": "政府は2026年12月18日、国家安全保障会議と臨時閣議で、新しい「国家安全保障戦略」「国家防衛戦略」「防衛力整備計画」の三文書を決めた。2022年に決めた前の国家安全保障戦略などを見直したもので、専守防衛に徹するなどの基本姿勢は変わらないとした。原子力を動力とする潜水艦の導入は、検討した上で、2027年度中をめどに結論を出すとした。",
+              "sources": [
+                {
+                  "title": "国家安全保障戦略について（2026年12月18日）",
+                  "publisher": "内閣官房",
+                  "url": "https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/index.html",
+                  "publishedOn": "2026-12-18",
+                  "retrievedOn": "2026-12-20"
+                },
+                {
+                  "title": "「国家安全保障戦略」要点（令和8年12月）",
+                  "publisher": "内閣官房",
+                  "url": "https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/kokka_anzenhoshou_senryaku_youten.pdf",
+                  "publishedOn": "2026-12-18",
+                  "retrievedOn": "2026-12-20"
+                },
+                {
+                  "title": "国家安全保障戦略（令和8年12月18日 国家安全保障会議決定・閣議決定）",
+                  "publisher": "内閣官房",
+                  "url": "https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/kokka_anzenhoshou_senryaku.pdf",
+                  "publishedOn": "2026-12-18",
+                  "retrievedOn": "2026-12-20"
+                },
+                {
+                  "title": "内閣官房長官談話（令和8年12月18日）",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/tyokan/105/20261218danwa.html",
+                  "publishedOn": "2026-12-18",
+                  "retrievedOn": "2026-12-20"
+                },
+                {
+                  "title": "内閣官房長官記者会見（令和8年12月18日午後）",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/tyoukanpress/202612/18_p.html",
+                  "publishedOn": "2026-12-18",
+                  "retrievedOn": "2026-12-20"
+                }
+              ],
+              "terms": [
+                "sanbunsho"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-21-mon-sougou-01-q1",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "政府は、2026年12月18日に安全保障の三文書を決めたのにあわせて、原子力を動力とする潜水艦を導入することを決めた。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "政府は、原子力を動力とする潜水艦の導入について、検討した上で、2027年度（令和9年度）中をめどに結論を出すとした。導入を決めたわけではない。官房長官談話は、原子力基本法などとの整合性や技術的な実現可能性、費用など、さまざまな論点があるとしている。",
+                  "sources": [
+                    {
+                      "title": "内閣官房長官談話（令和8年12月18日）",
+                      "publisher": "首相官邸",
+                      "url": "https://www.kantei.go.jp/jp/tyokan/105/20261218danwa.html",
+                      "publishedOn": "2026-12-18",
+                      "retrievedOn": "2026-12-20"
+                    }
+                  ]
+                },
+                {
+                  "id": "2026-12-21-mon-sougou-01-q2",
+                  "kind": "choice",
+                  "level": 3,
+                  "prompt": "2026年12月18日に決まった新しい国家安全保障戦略などに関する記述として、最も妥当なのはどれか。",
+                  "choices": [
+                    "新しい国家安全保障戦略は、非核三原則を政策上の方針から外し、核兵器についての方針を改めるとした。",
+                    "新しい国家安全保障戦略は、2015年に決めた前の戦略を見直したもので、国際協調を旨とする積極的平和主義の姿勢は変えないとした。",
+                    "新しい国家安全保障戦略は、専守防衛に徹し、他国に脅威を与えるような軍事大国とはならないという基本姿勢を変えないとした。",
+                    "三文書は、国家安全保障会議と閣議で決まった。三文書のうち、国家安全保障に関する基本方針にあたるのは、防衛力整備計画である。"
+                  ],
+                  "answer": 2,
+                  "explanation": "新しい国家安全保障戦略は、平和国家として専守防衛に徹し、他国に脅威を与えるような軍事大国とはならず、非核三原則を政策上の方針として堅持するとした。国際協調を旨とする積極的平和主義などの基本姿勢も変わらないとした。見直した前の戦略は、2022年12月16日に決めたもの。国家安全保障に関する基本方針にあたるのは、国家安全保障戦略。",
+                  "sources": [
+                    {
+                      "title": "「国家安全保障戦略」要点（令和8年12月）",
+                      "publisher": "内閣官房",
+                      "url": "https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/kokka_anzenhoshou_senryaku_youten.pdf",
+                      "publishedOn": "2026-12-18",
+                      "retrievedOn": "2026-12-20"
+                    },
+                    {
+                      "title": "国家安全保障戦略（令和8年12月18日 国家安全保障会議決定・閣議決定）",
+                      "publisher": "内閣官房",
+                      "url": "https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/kokka_anzenhoshou_senryaku.pdf",
+                      "publishedOn": "2026-12-18",
+                      "retrievedOn": "2026-12-20"
+                    },
+                    {
+                      "title": "国家安全保障戦略について（2026年12月18日）",
+                      "publisher": "内閣官房",
+                      "url": "https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/index.html",
+                      "publishedOn": "2026-12-18",
+                      "retrievedOn": "2026-12-20"
+                    },
+                    {
+                      "title": "内閣官房長官記者会見（令和8年12月18日午後）",
+                      "publisher": "首相官邸",
+                      "url": "https://www.kantei.go.jp/jp/tyoukanpress/202612/18_p.html",
+                      "publishedOn": "2026-12-18",
+                      "retrievedOn": "2026-12-20"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "section": "keizai",
+          "stories": [
+            {
+              "id": "2026-12-21-mon-keizai-01",
+              "headline": "日銀 金利1.5％に",
+              "eventOn": "2026-12-18",
+              "field": "keizai",
+              "body": "日本銀行は2026年12月18日の金融政策決定会合で、無担保コールレート（オーバーナイト物）を1.5％程度で推移するよう促すと決め、政策金利をそれまでの1.25％程度から引き上げた。賛成7、反対2だった。消費者物価の基調的な上昇率は、2％の「物価安定の目標」とおおむね整合的な水準になっているとした。",
+              "sources": [
+                {
+                  "title": "金融市場調節方針の変更について（2026年12月18日）",
+                  "publisher": "日本銀行",
+                  "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+                  "publishedOn": "2026-12-18",
+                  "retrievedOn": "2026-12-20"
+                },
+                {
+                  "title": "（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）",
+                  "publisher": "日本銀行",
+                  "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+                  "publishedOn": "2026-12-18",
+                  "retrievedOn": "2026-12-20"
+                },
+                {
+                  "title": "2％の「物価安定の目標」（2026年12月20日に確認）",
+                  "publisher": "日本銀行",
+                  "url": "https://www.boj.or.jp/mopo/outline/target.htm",
+                  "retrievedOn": "2026-12-20"
+                },
+                {
+                  "title": "日本銀行法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/409AC0000000089",
+                  "retrievedOn": "2026-12-20"
+                }
+              ],
+              "terms": [
+                "mutanpo-call"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-21-mon-keizai-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "日本銀行が2026年12月18日の金融政策決定会合で決めた、無担保コールレート（オーバーナイト物）の新しい水準はどれか。",
+                  "choices": [
+                    "0.75％程度",
+                    "1.0％程度",
+                    "1.25％程度",
+                    "1.5％程度"
+                  ],
+                  "answer": 3,
+                  "explanation": "日本銀行は、無担保コールレート（オーバーナイト物）を1.5％程度で推移するよう促すと決めた。それまでは1.25％程度で、0.25％引き上げた。",
+                  "sources": [
+                    {
+                      "title": "金融市場調節方針の変更について（2026年12月18日）",
+                      "publisher": "日本銀行",
+                      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+                      "publishedOn": "2026-12-18",
+                      "retrievedOn": "2026-12-20"
+                    },
+                    {
+                      "title": "（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）",
+                      "publisher": "日本銀行",
+                      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+                      "publishedOn": "2026-12-18",
+                      "retrievedOn": "2026-12-20"
+                    }
+                  ]
+                },
+                {
+                  "id": "2026-12-21-mon-keizai-01-q2",
+                  "kind": "choice",
+                  "level": 3,
+                  "prompt": "日本銀行の金融政策と、2026年12月18日の決定に関する記述として、最も妥当なのはどれか。",
+                  "choices": [
+                    "日本銀行の金融政策は、政策委員会が金融政策決定会合で決める。2026年12月18日の会合では、賛成多数で政策金利の引き上げを決めた。",
+                    "日本銀行の金融政策は、政府の閣議で決める。2026年12月18日には、無担保コールレート（オーバーナイト物）の水準を引き上げた。",
+                    "日本銀行の「物価安定の目標」は、企業物価指数の前年比上昇率2％である。日銀は、12月18日の会合で政策金利を引き上げた。",
+                    "2026年12月時点の日本銀行法は、通貨及び金融の調節を、内閣総理大臣の指示に従って行うと定めている。日銀は、12月18日に政策金利を引き上げた。"
+                  ],
+                  "answer": 0,
+                  "explanation": "日本銀行の金融政策は、政策委員会が金融政策決定会合で決める。2026年12月18日の会合は、賛成7・反対2で、政策金利を引き上げた。日本銀行法は、通貨及び金融の調節における日銀の自主性は尊重されなければならないと定めている。「物価安定の目標」は、消費者物価の前年比上昇率2％（2013年1月に決定）。",
+                  "sources": [
+                    {
+                      "title": "金融市場調節方針の変更について（2026年12月18日）",
+                      "publisher": "日本銀行",
+                      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+                      "publishedOn": "2026-12-18",
+                      "retrievedOn": "2026-12-20"
+                    },
+                    {
+                      "title": "日本銀行法",
+                      "publisher": "e-Gov 法令検索（デジタル庁）",
+                      "url": "https://laws.e-gov.go.jp/law/409AC0000000089",
+                      "retrievedOn": "2026-12-20"
+                    },
+                    {
+                      "title": "2％の「物価安定の目標」（2026年12月20日に確認）",
+                      "publisher": "日本銀行",
+                      "url": "https://www.boj.or.jp/mopo/outline/target.htm",
+                      "retrievedOn": "2026-12-20"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "section": "kokusai",
+          "stories": [
+            {
+              "id": "2026-12-21-mon-kokusai-01",
+              "headline": "国連加盟70年で式典",
+              "eventOn": "2026-12-18",
+              "field": "kokusai",
+              "body": "日本の国際連合への加盟70周年を記念する式典が、2026年12月18日に東京都内で開かれた。高市首相は式辞で、日本はこの70年間、国連を中心とする多国間主義を外交の柱としてきたと述べた。日本は1956年に国連に加盟した。",
+              "sources": [
+                {
+                  "title": "総理の一日 国連加盟70周年記念式典（令和8年12月18日）",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/105/actions/202612/18kokuren70shukiten.html",
+                  "publishedOn": "2026-12-18",
+                  "retrievedOn": "2026-12-20"
+                },
+                {
+                  "title": "国連加盟国加盟年順序（2026年12月20日に確認）",
+                  "publisher": "国連広報センター",
+                  "url": "https://www.unic.or.jp/info/un/un_organization/member_nations/chronologicalorder/",
+                  "retrievedOn": "2026-12-20"
+                },
+                {
+                  "title": "北方領土問題とは 歴史（2026年12月20日に確認）",
+                  "publisher": "内閣府 北方対策本部",
+                  "url": "https://www8.cao.go.jp/hoppo/mondai/02.html",
+                  "retrievedOn": "2026-12-20"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-21-mon-kokusai-01-q1",
+                  "kind": "compare",
+                  "level": 2,
+                  "prompt": "日本の国際連合への加盟と、日本のサンフランシスコ平和条約への調印。先に行われたのは、どちらか。",
+                  "choices": [
+                    "国際連合への加盟",
+                    "サンフランシスコ平和条約への調印"
+                  ],
+                  "answer": 1,
+                  "explanation": "日本は1951年にサンフランシスコ平和条約に調印し、1956年に国際連合に加盟した。2026年12月18日には、加盟70周年の記念式典が東京都内で開かれた。",
+                  "sources": [
+                    {
+                      "title": "北方領土問題とは 歴史（2026年12月20日に確認）",
+                      "publisher": "内閣府 北方対策本部",
+                      "url": "https://www8.cao.go.jp/hoppo/mondai/02.html",
+                      "retrievedOn": "2026-12-20"
+                    },
+                    {
+                      "title": "国連加盟国加盟年順序（2026年12月20日に確認）",
+                      "publisher": "国連広報センター",
+                      "url": "https://www.unic.or.jp/info/un/un_organization/member_nations/chronologicalorder/",
+                      "retrievedOn": "2026-12-20"
+                    },
+                    {
+                      "title": "総理の一日 国連加盟70周年記念式典（令和8年12月18日）",
+                      "publisher": "首相官邸",
+                      "url": "https://www.kantei.go.jp/jp/105/actions/202612/18kokuren70shukiten.html",
+                      "publishedOn": "2026-12-18",
+                      "retrievedOn": "2026-12-20"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "section": "shakai",
+          "stories": [
+            {
+              "id": "2026-12-21-mon-shakai-01",
+              "headline": "障害者雇用 前年を上回る",
+              "eventOn": "2026-12-18",
+              "field": "shakai",
+              "body": "厚生労働省は2026年12月18日、2026年6月1日時点の障害者の雇用状況の集計結果を公表した。民間企業で雇われている障害者の数と、従業員に占める割合（実雇用率、2.47％）は、どちらも前の年を上回った。法定雇用率を達成した企業の割合は47.3％だった。",
+              "sources": [
+                {
+                  "title": "令和８年 障害者雇用状況の集計結果（2026年12月18日）",
+                  "publisher": "厚生労働省",
+                  "url": "https://www.mhlw.go.jp/stf/newpage_78061.html",
+                  "publishedOn": "2026-12-18",
+                  "retrievedOn": "2026-12-20"
+                },
+                {
+                  "title": "令和８年 障害者雇用状況の集計結果（報道発表資料）",
+                  "publisher": "厚生労働省",
+                  "url": "https://www.mhlw.go.jp/content/11704000/001781659.pdf",
+                  "publishedOn": "2026-12-18",
+                  "retrievedOn": "2026-12-20"
+                }
+              ],
+              "terms": [
+                "houtei-koyouritsu"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-21-mon-shakai-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "障害者雇用促進法で、事業主が従業員のうち一定の割合以上の障害者を雇うよう義務付けられている、その割合を何というか。",
+                  "choices": [
+                    "実雇用率",
+                    "有効求人倍率",
+                    "完全失業率",
+                    "法定雇用率"
+                  ],
+                  "answer": 3,
+                  "explanation": "障害者雇用促進法は、事業主に、常時雇う従業員の一定の割合（法定雇用率）以上の障害者を雇うことを義務付けている。厚生労働省が2026年12月18日に公表した集計では、民間企業の実雇用率（実際に雇っている割合）は2.47％だった。",
+                  "sources": [
+                    {
+                      "title": "令和８年 障害者雇用状況の集計結果（報道発表資料）",
+                      "publisher": "厚生労働省",
+                      "url": "https://www.mhlw.go.jp/content/11704000/001781659.pdf",
+                      "publishedOn": "2026-12-18",
+                      "retrievedOn": "2026-12-20"
+                    }
+                  ]
+                },
+                {
+                  "id": "2026-12-21-mon-shakai-01-q2",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "障害者雇用促進法で、障害者を一定の割合以上雇う義務は、国や地方公共団体にも課されている。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "障害者雇用促進法は、民間企業のほか、国や地方公共団体にも、一定の割合以上の障害者を雇うことを義務付けている。2026年7月1日からの法定雇用率は、民間企業が2.7％、国と地方公共団体が3.0％。",
+                  "sources": [
+                    {
+                      "title": "令和８年 障害者雇用状況の集計結果（報道発表資料）",
+                      "publisher": "厚生労働省",
+                      "url": "https://www.mhlw.go.jp/content/11704000/001781659.pdf",
+                      "publishedOn": "2026-12-18",
+                      "retrievedOn": "2026-12-20"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "section": "sports",
+          "stories": [
+            {
+              "id": "2026-12-21-mon-sports-01",
+              "headline": "プロスポーツ大賞にペア",
+              "eventOn": "2026-12-17",
+              "field": "sports",
+              "body": "2026年度の第56回日本プロスポーツ大賞で、フィギュアスケートの三浦｜璃来《りく》選手と木原｜龍一《りゅういち》選手（りくりゅうペア）が大賞を受けた。2026年12月17日に東京都内で授与式典が開かれ、高市首相が祝辞で2人の受賞を祝った。",
+              "sources": [
+                {
+                  "title": "2026年度 第56回日本プロスポーツ大賞授賞者",
+                  "publisher": "公益財団法人 日本プロスポーツ協会",
+                  "url": "https://jpsa.jp/award2026.html",
+                  "retrievedOn": "2026-12-20"
+                },
+                {
+                  "title": "総理の一日 日本プロスポーツ大賞授与式典（令和8年12月17日）",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/105/actions/202612/17sports.html",
+                  "publishedOn": "2026-12-17",
+                  "retrievedOn": "2026-12-20"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-21-mon-sports-01-q1",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "2026年度の日本プロスポーツ大賞で大賞を受けた「りくりゅうペア」は、フィギュアスケートの選手である。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "大賞を受けた三浦｜璃来《りく》選手と木原｜龍一《りゅういち》選手は、フィギュアスケートの選手。2026年12月17日に東京都内で授与式典が開かれた。",
+                  "sources": [
+                    {
+                      "title": "2026年度 第56回日本プロスポーツ大賞授賞者",
+                      "publisher": "公益財団法人 日本プロスポーツ協会",
+                      "url": "https://jpsa.jp/award2026.html",
+                      "retrievedOn": "2026-12-20"
+                    },
+                    {
+                      "title": "総理の一日 日本プロスポーツ大賞授与式典（令和8年12月17日）",
+                      "publisher": "首相官邸",
+                      "url": "https://www.kantei.go.jp/jp/105/actions/202612/17sports.html",
+                      "publishedOn": "2026-12-17",
+                      "retrievedOn": "2026-12-20"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "common": [
+        {
+          "section": "joushiki",
+          "stories": [
+            {
+              "id": "2026-12-21-mon-joushiki-01",
+              "headline": "戦争の放棄",
+              "sources": [
+                {
+                  "title": "日本国憲法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION",
+                  "retrievedOn": "2026-12-20"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-kenpou-dai9jou-001",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "日本国憲法で、「戦争の放棄」の章に置かれ、戦争の放棄と戦力を持たないことを定めているのは第何条か。",
+                  "choices": [
+                    "第1条",
+                    "第9条",
+                    "第25条",
+                    "第96条"
+                  ],
+                  "answer": 1,
+                  "explanation": "日本国憲法の第2章「戦争の放棄」は第9条だけからなり、戦争と武力の行使などを放棄し、陸海空軍その他の戦力を持たないことを定めている。第1条は天皇、第25条は生存権、第96条は憲法の改正。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-mon-joushiki-02",
+              "headline": "国連の主要機関",
+              "sources": [
+                {
+                  "title": "国連憲章テキスト（2026年12月20日に確認）",
+                  "publisher": "国連広報センター",
+                  "url": "https://www.unic.or.jp/info/un/charter/text_japanese/",
+                  "retrievedOn": "2026-12-20"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-kokuren-shuyoukikan-001",
+                  "kind": "multi",
+                  "level": 2,
+                  "prompt": "国際連合憲章で、国連の「主要機関」とされているものを、すべて選べ。",
+                  "choices": [
+                    "総会",
+                    "世界保健機関（WHO）",
+                    "国際司法裁判所",
+                    "国際通貨基金（IMF）",
+                    "安全保障理事会",
+                    "ユネスコ"
+                  ],
+                  "answer": 0,
+                  "answers": [
+                    0,
+                    2,
+                    4
+                  ],
+                  "explanation": "国連憲章第7条は、主要機関として、総会・安全保障理事会・経済社会理事会・信託統治理事会・国際司法裁判所・事務局の6つを置くと定めている。WHO・IMF・ユネスコは、この6つに入っていない。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-mon-joushiki-03",
+              "headline": "国連の事務総長",
+              "sources": [
+                {
+                  "title": "国連憲章テキスト（2026年12月20日に確認）",
+                  "publisher": "国連広報センター",
+                  "url": "https://www.unic.or.jp/info/un/charter/text_japanese/",
+                  "retrievedOn": "2026-12-20"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-kokuren-jimusouchou-001",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "国際連合憲章で、国連の事務総長は、安全保障理事会の勧告にもとづいて総会が任命すると定められている。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "国連憲章第97条は、事務局は1人の事務総長と職員からなり、事務総長は安全保障理事会の勧告にもとづいて総会が任命すると定めている。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "section": "zatsugaku",
+          "stories": [
+            {
+              "id": "2026-12-21-mon-zatsugaku-01",
+              "headline": "2026年の冬至",
+              "sources": [
+                {
+                  "title": "令和8年（2026）暦要項 二十四節気および雑節",
+                  "publisher": "国立天文台",
+                  "url": "https://eco.mtk.nao.ac.jp/koyomi/yoko/2026/rekiyou262.html",
+                  "retrievedOn": "2026-12-20"
+                },
+                {
+                  "title": "1年のうちで、日の出、日の入が一番早い日(遅い日) はいつ？（2026年12月20日に確認）",
+                  "publisher": "国立天文台",
+                  "url": "https://www.nao.ac.jp/faq/a0104.html",
+                  "retrievedOn": "2026-12-20"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-touji-2026-001",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "2026年の冬至は、12月21日である。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "国立天文台の暦要項では、2026年の冬至は12月22日（5時50分）。冬至は、太陽の黄経が270度になる日で、1年のうちで昼間がいちばん短い日。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "2026-12-21-mon-sougou-01-q1",
+        "common-kenpou-dai9jou-001",
+        "2026-12-21-mon-keizai-01-q1",
+        "common-kokuren-shuyoukikan-001",
+        "2026-12-21-mon-kokusai-01-q1",
+        "2026-12-21-mon-shakai-01-q1",
+        "2026-12-21-mon-sports-01-q1",
+        "2026-12-21-mon-shakai-01-q2",
+        "2026-12-21-mon-sougou-01-q2",
+        "common-touji-2026-001",
+        "2026-12-21-mon-keizai-01-q2",
+        "common-kokuren-jimusouchou-001"
       ]
     }
   ],
@@ -19490,6 +20084,34 @@
           "publisher": "出入国在留管理庁",
           "url": "https://www.moj.go.jp/isa/applications/faq/ikusei_qa_00002.html",
           "retrievedOn": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "sanbunsho",
+      "term": "安全保障の三文書",
+      "definition": "安全保障に関する3つの文書。「国家安全保障戦略」「国家防衛戦略」「防衛力整備計画」をいう。",
+      "sources": [
+        {
+          "title": "国家安全保障戦略について（2026年12月18日）",
+          "publisher": "内閣官房",
+          "url": "https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/index.html",
+          "publishedOn": "2026-12-18",
+          "retrievedOn": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "houtei-koyouritsu",
+      "term": "法定雇用率（障害者）",
+      "definition": "障害者雇用促進法にもとづき、事業主が常時雇う従業員のうち、障害者を雇わなければならない割合。民間企業は2026年7月1日から2.7％（それまでは2.5％）。実際に雇っている割合は、実雇用率という。",
+      "sources": [
+        {
+          "title": "令和８年 障害者雇用状況の集計結果（報道発表資料）",
+          "publisher": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/content/11704000/001781659.pdf",
+          "publishedOn": "2026-12-18",
+          "retrievedOn": "2026-12-20"
         }
       ]
     }
