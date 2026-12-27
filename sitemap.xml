@@ -13957,6 +13957,34 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://atelier.thehaven.jp/kirikaedrill/zh-hans/practice/"/>
   </url>
   <url>
+    <loc>https://atelier.thehaven.jp/kirikaedrill/skills-test/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://atelier.thehaven.jp/kirikaedrill/skills-test/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier.thehaven.jp/kirikaedrill/en/skills-test/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://atelier.thehaven.jp/kirikaedrill/vi/skills-test/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://atelier.thehaven.jp/kirikaedrill/zh-hans/skills-test/"/>
+  </url>
+  <url>
+    <loc>https://atelier.thehaven.jp/kirikaedrill/en/skills-test/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://atelier.thehaven.jp/kirikaedrill/skills-test/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier.thehaven.jp/kirikaedrill/en/skills-test/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://atelier.thehaven.jp/kirikaedrill/vi/skills-test/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://atelier.thehaven.jp/kirikaedrill/zh-hans/skills-test/"/>
+  </url>
+  <url>
+    <loc>https://atelier.thehaven.jp/kirikaedrill/vi/skills-test/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://atelier.thehaven.jp/kirikaedrill/skills-test/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier.thehaven.jp/kirikaedrill/en/skills-test/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://atelier.thehaven.jp/kirikaedrill/vi/skills-test/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://atelier.thehaven.jp/kirikaedrill/zh-hans/skills-test/"/>
+  </url>
+  <url>
+    <loc>https://atelier.thehaven.jp/kirikaedrill/zh-hans/skills-test/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://atelier.thehaven.jp/kirikaedrill/skills-test/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atelier.thehaven.jp/kirikaedrill/en/skills-test/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://atelier.thehaven.jp/kirikaedrill/vi/skills-test/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://atelier.thehaven.jp/kirikaedrill/zh-hans/skills-test/"/>
+  </url>
+  <url>
     <loc>https://atelier.thehaven.jp/kirikaedrill/privacy/</loc>
   </url>
   <url>
@@ -13970,6 +13998,9 @@
   </url>
   <url>
     <loc>https://atelier.thehaven.jp/newsdrill/practice/</loc>
+  </url>
+  <url>
+    <loc>https://atelier.thehaven.jp/newsdrill/issues/19/</loc>
   </url>
   <url>
     <loc>https://atelier.thehaven.jp/newsdrill/issues/18/</loc>

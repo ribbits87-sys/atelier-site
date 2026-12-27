@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-23T17:26:25+09:00",
+  "generatedAt": "2026-12-27T23:03:56+09:00",
   "issues": [
     {
       "id": "2026-10-23-fri",
@@ -9082,6 +9082,533 @@
         "2026-12-24-thu-kagaku-01-q2",
         "2026-12-24-thu-seiji-01-q2",
         "2026-12-24-thu-sougou-01-q3"
+      ]
+    },
+    {
+      "id": "2026-12-28-mon",
+      "number": 20,
+      "kind": "regular",
+      "publishAt": "2026-12-28T06:30:00+09:00",
+      "covers": {
+        "from": "2026-12-24",
+        "to": "2026-12-27"
+      },
+      "pages": [
+        {
+          "number": 1,
+          "section": "sougou",
+          "stories": [
+            {
+              "id": "2026-12-28-mon-sougou-01",
+              "headline": "来年度予算案 151兆円",
+              "eventOn": "2026-12-25",
+              "field": "keizai",
+              "body": "政府は2026年12月25日の閣議で、令和9年度（2027年度）予算案の一般会計の概算を決めた。歳出と歳入の総額はそれぞれ151兆6,587億円で、前の年度の当初予算より29兆3,495億円多い。歳入のうち、税収は99兆7,610億円、国債の発行による公債金は39兆5,120億円を見込んだ。",
+              "sources": [
+                {
+                  "title": "令和９年度予算フレーム（令和8年12月25日）",
+                  "publisher": "財務省",
+                  "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/02.pdf",
+                  "publishedOn": "2026-12-25",
+                  "retrievedOn": "2026-12-27"
+                },
+                {
+                  "title": "我が国の財政事情（令和9年度予算政府案）",
+                  "publisher": "財務省",
+                  "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/04.pdf",
+                  "publishedOn": "2026-12-25",
+                  "retrievedOn": "2026-12-27"
+                },
+                {
+                  "title": "令和8年12月25日（金）定例閣議案件",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html",
+                  "publishedOn": "2026-12-25",
+                  "retrievedOn": "2026-12-27"
+                }
+              ],
+              "terms": [
+                "primary-balance",
+                "kakugi-kettei"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-28-mon-sougou-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月25日に閣議で決まった2027年度予算案で、一般会計の総額はおよそいくらか。",
+                  "choices": [
+                    "約92兆円",
+                    "約122兆円",
+                    "約152兆円",
+                    "約182兆円"
+                  ],
+                  "answer": 2,
+                  "explanation": "2027年度予算案の一般会計の総額は151兆6,587億円。2026年度の当初予算（122兆3,092億円）より29兆3,495億円多い。"
+                },
+                {
+                  "id": "2026-12-28-mon-sougou-01-q2",
+                  "kind": "compare",
+                  "level": 1,
+                  "prompt": "2027年度予算案の一般会計の歳入で、額が大きいのはどちらか。",
+                  "choices": [
+                    "公債金（国債の発行による収入）",
+                    "税収"
+                  ],
+                  "answer": 1,
+                  "explanation": "税収は99兆7,610億円、公債金は39兆5,120億円を見込んだ。歳入の約3分の2を税収が占める。"
+                },
+                {
+                  "id": "2026-12-28-mon-sougou-01-q3",
+                  "kind": "choice",
+                  "level": 3,
+                  "prompt": "2027年度予算案と、国の予算のしくみに関する記述として、最も妥当なのはどれか。",
+                  "choices": [
+                    "一般会計の歳出では、社会保障関係費の額が、国債費や防衛関係費の額よりも大きい。",
+                    "一般会計の公債金はすべて建設公債によるもので、特例公債（赤字国債）は含まれない。",
+                    "一般会計のプライマリーバランス（基礎的財政収支）は、黒字を見込んでいる。",
+                    "国会に提出する予算は、衆議院より先に参議院に提出しなければならない。"
+                  ],
+                  "answer": 0,
+                  "explanation": "歳出は、社会保障関係費が41兆4,682億円、国債費が34兆6,657億円、防衛関係費が13兆3,359億円。公債金のうち27兆1,900億円は特例公債で、基礎的財政収支は約5.2兆円の赤字を見込む。予算は、日本国憲法第60条で、先に衆議院に提出すると定められている。",
+                  "sources": [
+                    {
+                      "title": "令和９年度予算フレーム（令和8年12月25日）",
+                      "publisher": "財務省",
+                      "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/02.pdf",
+                      "publishedOn": "2026-12-25",
+                      "retrievedOn": "2026-12-27"
+                    },
+                    {
+                      "title": "我が国の財政事情（令和9年度予算政府案）",
+                      "publisher": "財務省",
+                      "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/04.pdf",
+                      "publishedOn": "2026-12-25",
+                      "retrievedOn": "2026-12-27"
+                    },
+                    {
+                      "title": "日本国憲法",
+                      "publisher": "e-Gov 法令検索（デジタル庁）",
+                      "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION",
+                      "retrievedOn": "2026-12-27"
+                    }
+                  ],
+                  "terms": [
+                    "primary-balance"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "section": "seiji",
+          "stories": [
+            {
+              "id": "2026-12-28-mon-seiji-01",
+              "headline": "衆院定数 434人に",
+              "eventOn": "2026-12-25",
+              "body": "衆議院議員の定数を465人から434人に減らすことなどを定める法律が、2026年12月23日に参議院で可決されて成立し、25日の閣議で公布が決まった。比例代表の定数を31人減らして145人とし、比例代表の中国と四国の選挙区は一つにまとめる。新しい定数は、改正した規定の施行日以後に、初めて公示される総選挙から適用する。",
+              "sources": [
+                {
+                  "title": "現行の衆議院選挙制度の見直しのための公職選挙法の一部を改正する等の法律案要綱（第222回国会 衆法第3号）",
+                  "publisher": "衆議院",
+                  "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22205003.htm",
+                  "retrievedOn": "2026-12-27"
+                },
+                {
+                  "title": "議案審議経過情報（第222回国会 衆法第3号）",
+                  "publisher": "衆議院",
+                  "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE378A.htm",
+                  "retrievedOn": "2026-12-27"
+                },
+                {
+                  "title": "令和8年12月25日（金）定例閣議案件",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html",
+                  "publishedOn": "2026-12-25",
+                  "retrievedOn": "2026-12-27"
+                }
+              ],
+              "terms": [
+                "shuusei-sainte-lague"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-28-mon-seiji-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月23日に成立した法律で、議員の定数を31人減らすことになったのはどれか。",
+                  "choices": [
+                    "衆議院の小選挙区",
+                    "参議院の選挙区",
+                    "参議院の比例代表",
+                    "衆議院の比例代表"
+                  ],
+                  "answer": 3,
+                  "explanation": "衆議院の比例代表の定数を176人から145人に減らす。衆議院全体の定数は465人から434人になる。"
+                },
+                {
+                  "id": "2026-12-28-mon-seiji-01-q2",
+                  "kind": "choice",
+                  "level": 3,
+                  "prompt": "2026年12月23日に成立した、衆議院の選挙制度を見直す法律に関する記述として、最も妥当なのはどれか。",
+                  "choices": [
+                    "比例代表の選挙区（ブロック）をなくし、全国を一つの選挙区にする。",
+                    "比例代表の議席を割りふる計算の方式を、ドント式から別の方式に改める。",
+                    "重複立候補した人が比例代表で当選するために必要な、小選挙区での得票を引き下げる。",
+                    "参議院で否決されたあと、衆議院がもう一度可決して成立した。"
+                  ],
+                  "answer": 1,
+                  "explanation": "議席を割りふる方式を、ドント式から修正サン＝ラグ式に改める。比例代表の選挙区は、中国と四国を一つにまとめるが、なくすわけではない。重複立候補した人が比例代表で当選するために必要な小選挙区での得票は、引き上げられる。法律は、2026年12月1日に衆議院、23日に参議院で可決されて成立した。",
+                  "sources": [
+                    {
+                      "title": "現行の衆議院選挙制度の見直しのための公職選挙法の一部を改正する等の法律案要綱（第222回国会 衆法第3号）",
+                      "publisher": "衆議院",
+                      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22205003.htm",
+                      "retrievedOn": "2026-12-27"
+                    },
+                    {
+                      "title": "議案審議経過情報（第222回国会 衆法第3号）",
+                      "publisher": "衆議院",
+                      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE378A.htm",
+                      "retrievedOn": "2026-12-27"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "section": "keizai",
+          "stories": [
+            {
+              "id": "2026-12-28-mon-keizai-01",
+              "headline": "家事支援に税額控除",
+              "eventOn": "2026-12-25",
+              "body": "政府は2026年12月25日の閣議で、令和9年度（2027年度）税制改正の大綱を決めた。家事支援サービスやベビーシッターの利用料の一部を所得税から差し引く制度を設け、2028年1月以後に支払った分から対象にする。投資と賃上げの両方を促すための、企業向けの税制の見直しも盛り込んだ。",
+              "sources": [
+                {
+                  "title": "令和９年度税制改正の大綱の概要（令和8年12月25日閣議決定）",
+                  "publisher": "財務省",
+                  "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/09taikou_gaiyou.pdf",
+                  "publishedOn": "2026-12-25",
+                  "retrievedOn": "2026-12-27"
+                },
+                {
+                  "title": "令和９年度税制改正の大綱（令和8年12月25日閣議決定）",
+                  "publisher": "財務省",
+                  "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/20261225taikou.pdf",
+                  "publishedOn": "2026-12-25",
+                  "retrievedOn": "2026-12-27"
+                },
+                {
+                  "title": "令和8年12月25日（金）定例閣議案件",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html",
+                  "publishedOn": "2026-12-25",
+                  "retrievedOn": "2026-12-27"
+                }
+              ],
+              "terms": [
+                "zeigaku-koujo"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-28-mon-keizai-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月25日に閣議で決まった2027年度税制改正の大綱で、利用料の一部を所得税から差し引く制度を新しく設けるとされたのはどれか。",
+                  "choices": [
+                    "家事支援サービスやベビーシッター",
+                    "スポーツジムや運動教室",
+                    "鉄道や路線バスの定期券",
+                    "語学や資格の通信講座"
+                  ],
+                  "answer": 0,
+                  "explanation": "一定の要件を満たす家事支援サービスやベビーシッターについて、年間50万円までの利用料の20％にあたる額を、所得税から差し引く。育児・介護と仕事の両立を支える取り組みの一つとされた。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "section": "kokusai",
+          "stories": [
+            {
+              "id": "2026-12-28-mon-kokusai-01",
+              "headline": "米軍駐留経費で合意",
+              "eventOn": "2026-12-25",
+              "body": "日米の外務・防衛当局は2026年12月25日、在日米軍の駐留経費の日本側の負担について、新たな特別協定などの内容で実質合意した。期間は2027年度から2031年度までの5年間で、日本側が負担する予算額は最大約1兆6,600億円、年平均で約3,320億円となる。",
+              "sources": [
+                {
+                  "title": "在日米軍駐留経費負担（同盟強靱化予算）についての実質合意（令和8年12月25日）",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04679.html",
+                  "publishedOn": "2026-12-25",
+                  "retrievedOn": "2026-12-27"
+                },
+                {
+                  "title": "令和8年版防衛白書 1 在日米軍の駐留",
+                  "publisher": "防衛省",
+                  "url": "https://www.mod.go.jp/j/press/wp/wp2026/html/n320401000.html",
+                  "retrievedOn": "2026-12-27"
+                }
+              ],
+              "terms": [
+                "tokubetsu-kyoutei"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-28-mon-kokusai-01-q1",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "2026年12月時点で、在日米軍の駐留経費の日本側の負担について、日本政府が使っている通称はどれか。",
+                  "choices": [
+                    "米軍再編関係経費",
+                    "同盟強靱化予算",
+                    "政府安全保障能力強化支援",
+                    "国際情勢等対応予備費"
+                  ],
+                  "answer": 1,
+                  "explanation": "防衛白書によると、2022年度からの特別協定をめぐる交渉の結果を踏まえ、在日米軍駐留経費負担の通称を「同盟強靱化予算」とした。日米同盟を一層強化する基盤をつくることに、この経費を使うという考え方による。"
+                },
+                {
+                  "id": "2026-12-28-mon-kokusai-01-q2",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "2026年12月25日に日米が実質合意した在日米軍の駐留経費の新たな特別協定では、在日米軍の施設などで働く労働者の労務費を、日本側も負担する。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "新たな特別協定では、日本側が2万5,462人分の労務費を負担する。このほか、光熱水料等、訓練資機材調達費、訓練移転費も負担する。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "section": "shakai",
+          "stories": [
+            {
+              "id": "2026-12-28-mon-shakai-01",
+              "headline": "労組の組織率 15.9％",
+              "eventOn": "2026-12-24",
+              "body": "厚生労働省は2026年12月24日、令和8年（2026年）の労働組合基礎調査の結果を公表した。6月30日の時点の労働組合員は993万5千人で、前の年より8千人増えた。一方で、推定組織率は15.9％となり、前の年より0.1ポイント下がった。",
+              "sources": [
+                {
+                  "title": "令和８年労働組合基礎調査の概況 結果の概要 1 労働組合及び労働組合員の状況",
+                  "publisher": "厚生労働省",
+                  "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/roushi/kiso/26/dl/01.pdf",
+                  "publishedOn": "2026-12-24",
+                  "retrievedOn": "2026-12-27"
+                },
+                {
+                  "title": "令和８年労働組合基礎調査の概況",
+                  "publisher": "厚生労働省",
+                  "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/roushi/kiso/26/index.html",
+                  "publishedOn": "2026-12-24",
+                  "retrievedOn": "2026-12-27"
+                }
+              ],
+              "terms": [
+                "suitei-soshikiritsu"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-28-mon-shakai-01-q1",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "厚生労働省が公表する労働組合の「推定組織率」は、何に占める労働組合員の割合か。",
+                  "choices": [
+                    "15歳以上の人口",
+                    "企業の数",
+                    "雇用者の数",
+                    "完全失業者の数"
+                  ],
+                  "answer": 2,
+                  "explanation": "推定組織率は、雇用者数に占める労働組合員数の割合。雇用者数には、総務省の労働力調査の6月分の数字を使う。"
+                },
+                {
+                  "id": "2026-12-28-mon-shakai-01-q2",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "2026年12月24日に公表された2026年の労働組合の推定組織率は、前の年より上がった。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "推定組織率は15.9％で、前の年より0.1ポイント下がった。労働組合員は8千人増えたが、雇用者数がそれを上回る割合で増えた。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "section": "sports",
+          "stories": [
+            {
+              "id": "2026-12-28-mon-sports-01",
+              "headline": "全日本女子 中井が優勝",
+              "eventOn": "2026-12-26",
+              "body": "フィギュアスケートの第95回全日本選手権大会は、2026年12月26日に大阪府門真市で女子のフリーが行われ、中井亜美が合計230.29点で優勝した。前日のショートプログラムに続き、フリーでも1位だった。2位は住吉りをん、3位は島田麻央だった。",
+              "sources": [
+                {
+                  "title": "第95回全日本選手権大会 女子 最終結果",
+                  "publisher": "日本スケート連盟",
+                  "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/CAT002RS.htm",
+                  "retrievedOn": "2026-12-27"
+                },
+                {
+                  "title": "第95回全日本選手権大会（日程・会場）",
+                  "publisher": "日本スケート連盟",
+                  "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/index.htm",
+                  "retrievedOn": "2026-12-27"
+                }
+              ],
+              "terms": [],
+              "questions": [
+                {
+                  "id": "2026-12-28-mon-sports-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月26日、フィギュアスケートの第95回全日本選手権大会の女子で優勝した選手は誰か。",
+                  "choices": [
+                    "島田麻央",
+                    "住吉りをん",
+                    "千葉百音",
+                    "中井亜美"
+                  ],
+                  "answer": 3,
+                  "explanation": "中井亜美が、ショートプログラムとフリーの両方で1位となり、合計230.29点で優勝した。2位は住吉りをん、3位は島田麻央、4位は千葉百音だった。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "common": [
+        {
+          "section": "joushiki",
+          "stories": [
+            {
+              "id": "2026-12-28-mon-joushiki-01",
+              "headline": "暫定予算",
+              "sources": [
+                {
+                  "title": "財政法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/322AC0000000034",
+                  "retrievedOn": "2026-12-27"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-zantei-yosan-001",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "2026年12月時点の財政法で、暫定予算は、その年度の予算が成立したあとも、別の予算として効力が続くとされている。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "財政法第30条は、暫定予算は、その年度の予算が成立したときに効力を失うと定めている。内閣は、必要に応じて、一会計年度のうちの一定期間についての暫定予算を作り、国会に提出することができる。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-28-mon-joushiki-02",
+              "headline": "労働三権",
+              "sources": [
+                {
+                  "title": "日本国憲法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION",
+                  "retrievedOn": "2026-12-27"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-roudou-sanken-001",
+                  "kind": "multi",
+                  "level": 2,
+                  "prompt": "日本国憲法第28条が、勤労者に保障しているものを、すべて選べ。",
+                  "choices": [
+                    "団結する権利",
+                    "団体で会社を経営する権利",
+                    "団体交渉をする権利",
+                    "団体で会社の役員を選ぶ権利",
+                    "団体行動をする権利"
+                  ],
+                  "answer": 0,
+                  "answers": [
+                    0,
+                    2,
+                    4
+                  ],
+                  "explanation": "日本国憲法第28条は、勤労者の団結する権利と、団体交渉その他の団体行動をする権利を保障すると定めている。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "section": "zatsugaku",
+          "stories": [
+            {
+              "id": "2026-12-28-mon-zatsugaku-01",
+              "headline": "元日",
+              "sources": [
+                {
+                  "title": "国民の祝日に関する法律",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/323AC1000000178",
+                  "retrievedOn": "2026-12-27"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-ganjitsu-001",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "2026年12月時点の国民の祝日に関する法律で、1月2日と1月3日は、国民の祝日に含まれていない。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "国民の祝日に関する法律は、1月1日の元日を「年のはじめを祝う」日と定めている。この法律が1月の国民の祝日としているのは、元日と、1月の第2月曜日の成人の日で、1月2日と3日は入っていない。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "2026-12-28-mon-sougou-01-q1",
+        "2026-12-28-mon-sougou-01-q2",
+        "common-zantei-yosan-001",
+        "2026-12-28-mon-seiji-01-q1",
+        "2026-12-28-mon-keizai-01-q1",
+        "2026-12-28-mon-kokusai-01-q1",
+        "2026-12-28-mon-kokusai-01-q2",
+        "common-ganjitsu-001",
+        "2026-12-28-mon-shakai-01-q1",
+        "2026-12-28-mon-shakai-01-q2",
+        "common-roudou-sanken-001",
+        "2026-12-28-mon-sports-01-q1",
+        "2026-12-28-mon-seiji-01-q2",
+        "2026-12-28-mon-sougou-01-q3"
       ]
     }
   ],
@@ -20580,6 +21107,70 @@
           "url": "https://www.meti.go.jp/press/2026/12/20261222001.html",
           "publishedOn": "2026-12-22",
           "retrievedOn": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "shuusei-sainte-lague",
+      "term": "ドント式と修正サン＝ラグ式",
+      "definition": "比例代表の議席を割りふる計算の方式。得票数を、ドント式は1、2、3…の整数で、修正サン＝ラグ式は1.4と3以上の奇数で割り、答えの大きいものから順に、定数の分まで議席を割り当てる。",
+      "sources": [
+        {
+          "title": "現行の衆議院選挙制度の見直しのための公職選挙法の一部を改正する等の法律案要綱（第222回国会 衆法第3号）",
+          "publisher": "衆議院",
+          "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22205003.htm",
+          "retrievedOn": "2026-12-27"
+        },
+        {
+          "title": "公職選挙法",
+          "publisher": "e-Gov 法令検索（デジタル庁）",
+          "url": "https://laws.e-gov.go.jp/law/325AC1000000100",
+          "retrievedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "zeigaku-koujo",
+      "term": "税額控除",
+      "definition": "計算した税金の額から、一定の額を差し引くこと。税金を計算するもとになる所得から差し引く「所得控除」とは別のしくみ。",
+      "sources": [
+        {
+          "title": "No.1200 税額控除（2026年12月27日に確認）",
+          "publisher": "国税庁",
+          "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1200.htm",
+          "retrievedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "tokubetsu-kyoutei",
+      "term": "特別協定（在日米軍の駐留経費）",
+      "definition": "日米地位協定第24条が定める経費の負担の原則について、特別な措置を定める日本と米国の協定。1987年に初めて結ばれた。",
+      "sources": [
+        {
+          "title": "令和8年版防衛白書 1 在日米軍の駐留",
+          "publisher": "防衛省",
+          "url": "https://www.mod.go.jp/j/press/wp/wp2026/html/n320401000.html",
+          "retrievedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "suitei-soshikiritsu",
+      "term": "労働組合基礎調査",
+      "definition": "労働組合と組合員の、産業や企業の規模などごとの分布を調べる厚生労働省の統計調査。すべての産業の労働組合を対象に、毎年6月30日の状況を調べる。",
+      "sources": [
+        {
+          "title": "労使関係総合調査（労働組合基礎調査）：調査の概要（2026年12月27日に確認）",
+          "publisher": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/toukei/list/13-23d.html",
+          "retrievedOn": "2026-12-27"
+        },
+        {
+          "title": "労使関係総合調査（労働組合基礎調査）：調査の概要（調査の沿革。2026年12月27日に確認）",
+          "publisher": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/toukei/list/13-23a.html",
+          "retrievedOn": "2026-12-27"
         }
       ]
     }
