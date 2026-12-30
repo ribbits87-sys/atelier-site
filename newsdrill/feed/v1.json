@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-28T10:15:21+09:00",
+  "generatedAt": "2026-12-30T17:17:37+09:00",
   "issues": [
     {
       "id": "2026-10-23-fri",
@@ -9614,6 +9614,615 @@
         "2026-12-28-mon-sports-01-q1",
         "2026-12-28-mon-seiji-01-q2",
         "2026-12-28-mon-sougou-01-q3"
+      ]
+    },
+    {
+      "id": "2026-12-31-thu",
+      "number": 21,
+      "kind": "regular",
+      "publishAt": "2026-12-31T06:30:00+09:00",
+      "covers": {
+        "from": "2026-12-28",
+        "to": "2026-12-30"
+      },
+      "pages": [
+        {
+          "number": 1,
+          "section": "sougou",
+          "stories": [
+            {
+              "id": "2026-12-31-thu-sougou-01",
+              "headline": "米軍 キューバを攻撃",
+              "eventOn": "2026-12-28",
+              "field": "kokusai",
+              "body": "米国は2026年12月28日、キューバの首都ハバナの港の周辺にある軍事施設を攻撃し、無人機やミサイルの計画に関わる施設だと説明した。キューバはこれを否定し、米国との外交関係を断った。国連の安全保障理事会は29日に緊急会合を開き、グテーレス事務総長は攻撃を非難して、自制と対話を求めた。",
+              "sources": [
+                {
+                  "title": "United States Strike on Cuba Draws Sharp Condemnation in Security Council（SC/16560、第10314回会合）",
+                  "publisher": "国際連合",
+                  "url": "https://press.un.org/en/2026/sc16560.doc.htm",
+                  "publishedOn": "2026-12-29",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "US military attack on Cuba violates international law says UN chief",
+                  "publisher": "国際連合（UN News）",
+                  "url": "https://news.un.org/en/story/2026/12/1169081",
+                  "publishedOn": "2026-12-28",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "米国によるキューバへの攻撃等についての会見",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken2.html",
+                  "publishedOn": "2026-12-28",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "キューバ共和国 基礎データ（2026年12月30日に確認）",
+                  "publisher": "外務省",
+                  "url": "https://www.mofa.go.jp/mofaj/area/cuba/data.html",
+                  "retrievedOn": "2026-12-30"
+                }
+              ],
+              "terms": [],
+              "questions": [
+                {
+                  "id": "2026-12-31-thu-sougou-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月28日、米国が軍事攻撃を行った、カリブ海にある国はどこか。",
+                  "choices": [
+                    "キューバ",
+                    "ジャマイカ",
+                    "ハイチ",
+                    "ドミニカ共和国"
+                  ],
+                  "answer": 0,
+                  "explanation": "米国は、キューバの首都ハバナの港の周辺にある軍事施設を攻撃した。トランプ大統領は無人機やミサイルの計画に関わる施設だと説明し、キューバは攻撃用の兵器の保有や開発を否定した。"
+                },
+                {
+                  "id": "2026-12-31-thu-sougou-01-q2",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "米国のキューバへの攻撃を受けて、2026年12月29日に緊急会合を開いた、国連の機関はどれか。",
+                  "choices": [
+                    "経済社会理事会",
+                    "国際司法裁判所",
+                    "安全保障理事会",
+                    "信託統治理事会"
+                  ],
+                  "answer": 2,
+                  "explanation": "安全保障理事会は、国際の平和と安全を守ることに主な責任を負う国連の機関。緊急会合は、キューバ、ロシア、中国の求めで開かれた。",
+                  "sources": [
+                    {
+                      "title": "United States Strike on Cuba Draws Sharp Condemnation in Security Council（SC/16560、第10314回会合）",
+                      "publisher": "国際連合",
+                      "url": "https://press.un.org/en/2026/sc16560.doc.htm",
+                      "publishedOn": "2026-12-29",
+                      "retrievedOn": "2026-12-30"
+                    },
+                    {
+                      "title": "国際連合憲章",
+                      "publisher": "国際連合広報センター",
+                      "url": "https://www.unic.or.jp/info/un/charter/text_japanese/",
+                      "retrievedOn": "2026-12-30"
+                    }
+                  ]
+                },
+                {
+                  "id": "2026-12-31-thu-sougou-01-q3",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "1961年に途絶えた米国とキューバの外交関係は、2015年に再開された。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "1959年のキューバ革命のあと、1961年に外交関係が途絶えたが、2015年に再開し、お互いに大使館を置いた。2026年12月の米国の攻撃を受けて、キューバは再び外交関係を断った。",
+                  "sources": [
+                    {
+                      "title": "キューバ共和国 基礎データ（2026年12月30日に確認）",
+                      "publisher": "外務省",
+                      "url": "https://www.mofa.go.jp/mofaj/area/cuba/data.html",
+                      "retrievedOn": "2026-12-30"
+                    },
+                    {
+                      "title": "United States Strike on Cuba Draws Sharp Condemnation in Security Council（SC/16560、第10314回会合）",
+                      "publisher": "国際連合",
+                      "url": "https://press.un.org/en/2026/sc16560.doc.htm",
+                      "publishedOn": "2026-12-29",
+                      "retrievedOn": "2026-12-30"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "section": "seiji",
+          "stories": [
+            {
+              "id": "2026-12-31-thu-seiji-01",
+              "headline": "文部科学大臣が交代",
+              "eventOn": "2026-12-28",
+              "body": "関芳弘文部科学大臣が辞任し、政府は2026年12月28日の閣議で、後任に｜髙階《たかがい》恵美子衆議院議員を充てる人事を決めた。髙階氏は同じ日、宮中での認証式のあと、高市早苗首相から辞令を受けた。関氏は、政治資金パーティーをめぐる批判で、文部科学行政に集中できない状況が続くのを避けたいとして、辞任を申し出ていた。",
+              "sources": [
+                {
+                  "title": "令和8年12月28日（月）持ち回り閣議案件",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122802.html",
+                  "publishedOn": "2026-12-28",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "関文部科学大臣の辞任等についての会見",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken.html",
+                  "publishedOn": "2026-12-28",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "髙階大臣の任命（総理の一日）",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/105/actions/202612/28daijin_ninmei.html",
+                  "publishedOn": "2026-12-28",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "第2次高市改造内閣 閣僚等名簿（2026年12月30日に確認）",
+                  "publisher": "首相官邸",
+                  "url": "https://www.kantei.go.jp/jp/105/meibo/index.html",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "日本国憲法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION",
+                  "retrievedOn": "2026-12-30"
+                }
+              ],
+              "terms": [
+                "kakugi-kettei"
+              ],
+              "questions": [
+                {
+                  "id": "2026-12-31-thu-seiji-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月28日に辞任し、後任が任命された閣僚はどれか。",
+                  "choices": [
+                    "厚生労働大臣",
+                    "環境大臣",
+                    "総務大臣",
+                    "文部科学大臣"
+                  ],
+                  "answer": 3,
+                  "explanation": "関芳弘文部科学大臣が辞任し、後任に｜髙階《たかがい》恵美子衆議院議員が任命された。高市早苗首相は、教育環境の充実、文化芸術の振興、科学技術・イノベーションの推進に取り組むよう指示した。"
+                },
+                {
+                  "id": "2026-12-31-thu-seiji-01-q2",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "日本国憲法で、国務大臣の任命と｜罷免《ひめん》は、天皇が認証すると定められている。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 0,
+                  "explanation": "日本国憲法第7条は、国務大臣の任免の認証を、天皇の国事行為の一つとしている。国務大臣を任命するのは、内閣総理大臣。",
+                  "sources": [
+                    {
+                      "title": "日本国憲法",
+                      "publisher": "e-Gov 法令検索（デジタル庁）",
+                      "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION",
+                      "retrievedOn": "2026-12-30"
+                    }
+                  ]
+                },
+                {
+                  "id": "2026-12-31-thu-seiji-01-q3",
+                  "kind": "choice",
+                  "level": 3,
+                  "prompt": "日本国憲法が定める内閣に関する記述として、最も妥当なのはどれか。",
+                  "choices": [
+                    "内閣総理大臣は、国会の同意がなければ、国務大臣を｜罷免《ひめん》することができない。",
+                    "内閣は、行政権の行使について、最高裁判所に対し連帯して責任を負う。",
+                    "国務大臣の過半数は、国会議員の中から選ばれなければならない。",
+                    "内閣総理大臣が欠けたときは、国務大臣の一人が残りの任期を引き継ぐ。"
+                  ],
+                  "answer": 2,
+                  "explanation": "日本国憲法第68条は、国務大臣の過半数を国会議員の中から選ぶと定め、内閣総理大臣は任意に国務大臣を罷免できるとしている。内閣が連帯して責任を負う相手は国会（第66条）。内閣総理大臣が欠けたとき、内閣は総辞職をしなければならない（第70条）。",
+                  "sources": [
+                    {
+                      "title": "日本国憲法",
+                      "publisher": "e-Gov 法令検索（デジタル庁）",
+                      "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION",
+                      "retrievedOn": "2026-12-30"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-thu-seiji-02",
+              "headline": "1団体が政党でなくなる",
+              "eventOn": "2026-12-28",
+              "body": "総務省は2026年12月28日、政治団体「民主改革の会」が、政治資金規正法に基づく政党でなくなったと公表した。政党でなくなった日は12月26日。同じ法律が定める政党の条件に当てはまらなくなったためとしている。",
+              "sources": [
+                {
+                  "title": "政治資金規正法に基づく政党でなくなった旨の公表",
+                  "publisher": "総務省",
+                  "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000287.html",
+                  "publishedOn": "2026-12-28",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "政治資金規正法に基づく政党でなくなった旨の公表（報道資料）",
+                  "publisher": "総務省",
+                  "url": "https://www.soumu.go.jp/main_content/001109841.pdf",
+                  "publishedOn": "2026-12-28",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "政治資金規正法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/323AC1000000194",
+                  "retrievedOn": "2026-12-30"
+                }
+              ],
+              "terms": [],
+              "questions": [
+                {
+                  "id": "2026-12-31-thu-seiji-02-q1",
+                  "kind": "truefalse",
+                  "level": 2,
+                  "prompt": "2026年12月時点の政治資金規正法で、直近の衆議院議員総選挙で2％以上の票を得た政治団体でも、所属する国会議員が5人に満たなければ「政党」にあたらない。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "政治資金規正法第3条は、所属する国会議員が5人以上いるか、衆議院の直近の総選挙や参議院の直近とその前の通常選挙のどれかで、有効投票の総数の2％以上の票を得たか、どちらかに当てはまる政治団体を「政党」としている。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "section": "keizai",
+          "stories": [
+            {
+              "id": "2026-12-31-thu-keizai-01",
+              "headline": "大納会 株価は前年超え",
+              "eventOn": "2026-12-30",
+              "body": "東京証券取引所は2026年12月30日、1年の取引を終える｜大納会《だいのうかい》を迎えた。東証株価指数（TOPIX）の終値は3,981.45で、前の年の終わりの3,408.97を上回った。2027年の最初の取引日の｜大発会《だいはっかい》は、1月4日。",
+              "sources": [
+                {
+                  "title": "リアルタイム株価指数値一覧（2026年12月30日の取引終了後、15時58分の更新で確認）",
+                  "publisher": "日本取引所グループ",
+                  "url": "https://www.jpx.co.jp/markets/indices/realvalues/index.html",
+                  "publishedOn": "2026-12-30",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "TOPIXの過去の推移（終値ベース。2025年末時点で確認）",
+                  "publisher": "日本取引所グループ",
+                  "url": "https://www.jpx.co.jp/markets/indices/topix/tvdivq00000030ne-att/topixyear_j.xls",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "2026年大納会・2027年大発会について",
+                  "publisher": "日本取引所グループ",
+                  "url": "https://www.jpx.co.jp/corporate/news/news-releases/0061/20261127-01.html",
+                  "publishedOn": "2026-11-27",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "用語集 大納会",
+                  "publisher": "日本取引所グループ",
+                  "url": "https://www.jpx.co.jp/glossary/ta/274.html",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "用語集 大発会",
+                  "publisher": "日本取引所グループ",
+                  "url": "https://www.jpx.co.jp/glossary/ta/275.html",
+                  "retrievedOn": "2026-12-30"
+                }
+              ],
+              "terms": [],
+              "questions": [
+                {
+                  "id": "2026-12-31-thu-keizai-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "東京証券取引所の、1年の最後の取引日を何というか。",
+                  "choices": [
+                    "｜大発会《だいはっかい》",
+                    "｜大納会《だいのうかい》",
+                    "権利確定日",
+                    "決算日"
+                  ],
+                  "answer": 1,
+                  "explanation": "2026年の大納会は12月30日だった。1年の最初の取引日は大発会といい、2027年は1月4日。"
+                },
+                {
+                  "id": "2026-12-31-thu-keizai-01-q2",
+                  "kind": "truefalse",
+                  "level": 1,
+                  "prompt": "東証株価指数（TOPIX）の2026年の終わりの値は、2025年の終わりの値より低かった。",
+                  "choices": [
+                    "○",
+                    "×"
+                  ],
+                  "answer": 1,
+                  "explanation": "2026年12月30日の終値は3,981.45で、2025年の終わりの3,408.97より約16.8％高い。",
+                  "terms": [
+                    "topix"
+                  ],
+                  "sources": [
+                    {
+                      "title": "リアルタイム株価指数値一覧（2026年12月30日の取引終了後、15時58分の更新で確認）",
+                      "publisher": "日本取引所グループ",
+                      "url": "https://www.jpx.co.jp/markets/indices/realvalues/index.html",
+                      "publishedOn": "2026-12-30",
+                      "retrievedOn": "2026-12-30"
+                    },
+                    {
+                      "title": "TOPIXの過去の推移（終値ベース。2025年末時点で確認）",
+                      "publisher": "日本取引所グループ",
+                      "url": "https://www.jpx.co.jp/markets/indices/topix/tvdivq00000030ne-att/topixyear_j.xls",
+                      "retrievedOn": "2026-12-30"
+                    },
+                    {
+                      "title": "TOPIX（東証株価指数、TPX）（2026年12月30日に確認）",
+                      "publisher": "日本取引所グループ",
+                      "url": "https://www.jpx.co.jp/markets/indices/topix/index.html",
+                      "retrievedOn": "2026-12-30"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "section": "sports",
+          "stories": [
+            {
+              "id": "2026-12-31-thu-sports-01",
+              "headline": "全日本総合 宮崎が優勝",
+              "eventOn": "2026-12-30",
+              "body": "バドミントンの第80回全日本総合選手権大会は、2026年12月30日に東京都の京王アリーナTOKYOで5種目の決勝が行われた。女子シングルスは｜宮崎《みやざき》｜友花《ともか》が、男子シングルスは｜沖本《おきもと》｜優大《ゆうだい》が優勝した。",
+              "sources": [
+                {
+                  "title": "第80回全日本総合バドミントン選手権大会 試合結果（12月30日 決勝）",
+                  "publisher": "日本バドミントン協会（BIRDSCORE）",
+                  "url": "https://www.birdscore.live/web/80alljapan/",
+                  "publishedOn": "2026-12-30",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "第80回全日本総合バドミントン選手権大会 女子シングルス 本戦結果",
+                  "publisher": "日本バドミントン協会",
+                  "url": "https://www.badminton.or.jp/all_japan/2026/result/1230/ws.pdf",
+                  "publishedOn": "2026-12-30",
+                  "retrievedOn": "2026-12-30"
+                }
+              ],
+              "terms": [],
+              "questions": [
+                {
+                  "id": "2026-12-31-thu-sports-01-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月30日、｜宮崎《みやざき》｜友花《ともか》が女子シングルスで優勝した「全日本総合選手権大会」は、何の競技の大会か。",
+                  "choices": [
+                    "卓球",
+                    "テニス",
+                    "ソフトテニス",
+                    "バドミントン"
+                  ],
+                  "answer": 3,
+                  "explanation": "第80回全日本総合バドミントン選手権大会の決勝。女子シングルスは、相手の途中棄権で宮崎友花が優勝した。男子シングルスは｜沖本《おきもと》｜優大《ゆうだい》が優勝した。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-thu-sports-02",
+              "headline": "全日本男子 三浦が優勝",
+              "eventOn": "2026-12-27",
+              "body": "フィギュアスケートの第95回全日本選手権大会は、2026年12月27日に大阪府門真市で男子のフリーが行われ、｜三浦《みうら》｜佳生《かお》が合計294.39点で優勝した。前々日のショートプログラムに続き、フリーでも1位だった。2位は｜中田《なかた》｜璃士《りお》、3位は｜佐藤《さとう》｜駿《しゅん》だった。",
+              "sources": [
+                {
+                  "title": "第95回全日本選手権大会 男子 最終結果",
+                  "publisher": "日本スケート連盟",
+                  "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/CAT001RS.htm",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "第95回全日本選手権大会（日程・会場）",
+                  "publisher": "日本スケート連盟",
+                  "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/index.htm",
+                  "retrievedOn": "2026-12-30"
+                }
+              ],
+              "terms": [],
+              "questions": [
+                {
+                  "id": "2026-12-31-thu-sports-02-q1",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "2026年12月27日、フィギュアスケートの第95回全日本選手権大会の男子で優勝した選手は誰か。",
+                  "choices": [
+                    "｜佐藤《さとう》｜駿《しゅん》",
+                    "｜三浦《みうら》｜佳生《かお》",
+                    "｜友野《ともの》｜一希《かずき》",
+                    "｜中田《なかた》｜璃士《りお》"
+                  ],
+                  "answer": 1,
+                  "explanation": "三浦佳生が、ショートプログラムとフリーの両方で1位となり、合計294.39点で優勝した。2位は中田璃士、3位は佐藤駿、5位は友野一希だった。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "common": [
+        {
+          "section": "joushiki",
+          "stories": [
+            {
+              "id": "2026-12-31-thu-joushiki-dondt",
+              "headline": "ドント式",
+              "sources": [
+                {
+                  "title": "公職選挙法",
+                  "publisher": "e-Gov 法令検索（デジタル庁）",
+                  "url": "https://laws.e-gov.go.jp/law/325AC1000000100",
+                  "retrievedOn": "2026-12-28"
+                },
+                {
+                  "title": "諸外国の下院の選挙制度（基本情報シリーズ22）",
+                  "publisher": "国立国会図書館",
+                  "url": "https://dl.ndl.go.jp/view/download/digidepo_9917795_po_201501c.pdf?contentNo=1",
+                  "retrievedOn": "2026-12-28"
+                },
+                {
+                  "title": "現行の衆議院選挙制度の見直しのための公職選挙法の一部を改正する等の法律案要綱（第222回国会 衆法第3号）",
+                  "publisher": "衆議院",
+                  "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22205003.htm",
+                  "retrievedOn": "2026-12-27"
+                },
+                {
+                  "title": "議案審議経過情報（第222回国会 衆法第3号）",
+                  "publisher": "衆議院",
+                  "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE378A.htm",
+                  "retrievedOn": "2026-12-27"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-dondt-001",
+                  "kind": "choice",
+                  "level": 1,
+                  "prompt": "比例代表の議席を割りふる「ドント式」は、各党の得票数を何で順に割っていく方式か。",
+                  "choices": [
+                    "1、3、5…の奇数",
+                    "1、2、3…の整数",
+                    "1、2、4、8…と倍にした数",
+                    "名簿にのせた候補者の数"
+                  ],
+                  "answer": 1,
+                  "explanation": "ドント式は、各党の得票数を1、2、3…の整数で順に割り、答えの大きいものから順に、定数の分まで議席を割り当てる方式。2026年12月時点の公職選挙法で、衆議院と参議院の比例代表の選挙に使われている。このうち衆議院は、12月23日に成立した法律で、修正サン＝ラグ式に改めることになった（新しい方式に変わる日は、別の法律で決める）。1、3、5…の奇数で割るのは、サン＝ラグ式。"
+                },
+                {
+                  "id": "common-dondt-002",
+                  "kind": "choice",
+                  "level": 2,
+                  "prompt": "比例代表の定数が4で、得票数がA党1,200票、B党500票、C党350票のとき、ドント式で割りふった議席はどうなるか。",
+                  "choices": [
+                    "A党2、B党1、C党1",
+                    "A党2、B党2、C党0",
+                    "A党3、B党1、C党0",
+                    "A党4、B党0、C党0"
+                  ],
+                  "answer": 2,
+                  "explanation": "得票数を1、2、3…で割ると、A党は1,200、600、400、B党は500、250、C党は350、175…になる。大きい順に4つ選ぶと、1,200（A党）、600（A党）、500（B党）、400（A党）なので、A党が3議席、B党が1議席になる。同じ得票でも、修正サン＝ラグ式なら、A党2、B党1、C党1になる。",
+                  "terms": [
+                    "shuusei-sainte-lague",
+                    "giseki-keisan-rei",
+                    "giseki-houshiki-chigai"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-thu-joushiki-un",
+              "headline": "国連憲章と安全保障理事会",
+              "sources": [
+                {
+                  "title": "国際連合憲章",
+                  "publisher": "国際連合広報センター",
+                  "url": "https://www.unic.or.jp/info/un/charter/text_japanese/",
+                  "retrievedOn": "2026-12-30"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-un-kenshou-anpori-001",
+                  "kind": "choice",
+                  "level": 3,
+                  "prompt": "国連憲章と安全保障理事会に関する記述として、最も妥当なのはどれか。",
+                  "choices": [
+                    "武力攻撃を受けた加盟国には、安全保障理事会が必要な措置をとるまでの間、自衛の権利が認められている。",
+                    "手続き以外の事項の決定は、常任理事国の一つが反対しても、9か国の賛成があれば成立する。",
+                    "安全保障理事会は、常任理事国の5か国と、任期が4年の非常任理事国の10か国で構成される。",
+                    "加盟国は、平和的な手段で解決できない争いであれば、武力を使って解決することを認められている。"
+                  ],
+                  "answer": 0,
+                  "explanation": "国連憲章第51条は、武力攻撃が発生した場合の個別的・集団的自衛の権利を認めている。手続き以外の事項の決定には、常任理事国の同意を含む9か国の賛成が要る（第27条）。理事国は15か国で、非常任理事国の任期は2年（第23条）。加盟国は、争いを平和的な手段で解決し、武力による威嚇や武力の行使を慎まなければならない（第2条）。"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-thu-joushiki-chusho",
+              "headline": "中小企業",
+              "sources": [
+                {
+                  "title": "2026年版 中小企業白書・小規模企業白書の概要",
+                  "publisher": "中小企業庁",
+                  "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/2026/PDF/2026gaiyou.pdf",
+                  "retrievedOn": "2026-12-30"
+                },
+                {
+                  "title": "中小企業・小規模事業者の数（2021年6月時点）の集計結果を公表します",
+                  "publisher": "中小企業庁",
+                  "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/2023/231213chukigyocnt.html",
+                  "publishedOn": "2023-12-13",
+                  "retrievedOn": "2026-12-30"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "common-chusho-koyou-001",
+                  "kind": "compare",
+                  "level": 2,
+                  "prompt": "2026年時点の日本で、雇用に占める割合が大きいのは、どちらか。",
+                  "choices": [
+                    "大企業",
+                    "中小企業"
+                  ],
+                  "answer": 1,
+                  "explanation": "2026年版の中小企業白書の概要は、中小企業が雇用の約7割を占めるとしている。企業の数では、2021年6月の時点で、中小企業が全体の99.7％を占める。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "2026-12-31-thu-sougou-01-q1",
+        "2026-12-31-thu-sougou-01-q2",
+        "2026-12-31-thu-sougou-01-q3",
+        "2026-12-31-thu-seiji-01-q1",
+        "2026-12-31-thu-seiji-01-q2",
+        "2026-12-31-thu-keizai-01-q1",
+        "2026-12-31-thu-keizai-01-q2",
+        "2026-12-31-thu-sports-02-q1",
+        "common-chusho-koyou-001",
+        "2026-12-31-thu-sports-01-q1",
+        "common-dondt-001",
+        "common-dondt-002",
+        "2026-12-31-thu-seiji-02-q1",
+        "2026-12-31-thu-seiji-01-q3",
+        "common-un-kenshou-anpori-001"
       ]
     }
   ],
@@ -21208,6 +21817,19 @@
           "publisher": "厚生労働省",
           "url": "https://www.mhlw.go.jp/toukei/list/13-23a.html",
           "retrievedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "topix",
+      "term": "TOPIX（東証株価指数）",
+      "definition": "日本の株式市場の広い範囲をとらえて計算する株価指数。1968年1月4日の時価総額を100として、その後の時価総額の動きを表す。",
+      "sources": [
+        {
+          "title": "TOPIX（東証株価指数、TPX）（2026年12月30日に確認）",
+          "publisher": "日本取引所グループ",
+          "url": "https://www.jpx.co.jp/markets/indices/topix/index.html",
+          "retrievedOn": "2026-12-30"
         }
       ]
     }
