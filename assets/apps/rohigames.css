@@ -10,7 +10,8 @@
 .lead-with-shot > img, .game-card img { display: block; width: 100%; border-radius: 12px; border: 1px solid var(--line); background: var(--paper-2); }
 .game-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 18px; }
 .game-card h3 { margin: 12px 0 4px; }
-.game-card .chip { margin: 0 0 8px; }
+.game-card .chip { margin: 0 6px 8px 0; }
+.game-card .chip.only { background: var(--app-soft, var(--paper-2)); color: var(--app-deep, var(--ink)); }
 .game-card p { font-size: 14px; line-height: 1.75; color: var(--ink-2); }
 @media (max-width: 560px) {
   .lead-with-shot { grid-template-columns: minmax(0, 1fr); gap: 20px; }
